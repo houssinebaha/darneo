@@ -44,11 +44,14 @@
     
     <!-- Security Headers -->
     <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
-    <meta http-equiv="X-Frame-Options" content="DENY"/>
+    <!-- X-Frame-Options doit être dans les headers HTTP, pas dans meta -->
+    <!-- <meta http-equiv="X-Frame-Options" content="DENY"/> -->
     <meta http-equiv="X-XSS-Protection" content="1; mode=block"/>
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
     <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()"/>
-    <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/>
+    <!-- Content Security Policy désactivé pour développement local -->
+    <!-- Réactiver en production avec configuration appropriée -->
+    <!-- <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/> -->
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='5' y='5' width='90' height='90' rx='18' fill='%23C46A3A'/%3E%3Cpath d='M50 15 L30 40 L70 40 Z' fill='white'/%3E%3Crect x='30' y='40' width='40' height='35' fill='white' rx='2'/%3E%3Crect x='42' y='55' width='16' height='20' fill='%23C46A3A' rx='1'/%3E%3C/svg%3E"/>
@@ -789,10 +792,10 @@
             <div class="inline-block mb-4">
                 <span class="text-xs sm:text-sm font-semibold text-primary dark:text-secondary uppercase tracking-wider px-4 py-2 bg-primary/10 dark:bg-secondary/10 rounded-full">Nos Services</span>
             </div>
-            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-text-main-light dark:text-white font-bold tracking-tight mb-4 sm:mb-6">
+            <h2 class="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-text-main-light dark:text-white font-bold tracking-tight mb-4 sm:mb-6 whitespace-nowrap">
                 Des solutions complètes pour <span class="text-primary dark:text-secondary">chaque projet</span>
             </h2>
-            <p class="text-base sm:text-lg md:text-xl lg:text-2xl text-text-main-light/70 dark:text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg text-text-main-light/70 dark:text-gray-400 max-w-2xl mx-auto font-light leading-relaxed">
                 L'alliance du raffinement marocain et de l'exigence européenne. Une approche architecturale pour rénover vos espaces avec âme et précision.
             </p>
         </div>
@@ -901,7 +904,7 @@
             <div class="group relative bg-white dark:bg-surface-dark rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 dark:border-gray-800">
                 <div class="relative h-64 sm:h-72 lg:h-80 overflow-hidden">
                     <img alt="Adaptation standards" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700 ease-out"
-                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHyQwhXUwaozgYTlohzNBPKzLOT8JxaDFvAFVH0600modpFma48GgzITI2lMjKAex-yMeTDuA-jFJ0S_eYUrhZXqBZ0E3aUQ2AKyiW_an63Rt9DnD2GRKuY0jjSame2wwqAIiJ3Bw6iGJ6tSNzS9-HT1oQIy23ZN82kS-YmBraO7IJ1bEcf6qcaU-A54M-J3AzDASztnbf2bNUdZ1Hy4kdg2xbLPYuURe2bhIze2hY79z0a3Y-y_l5R3c8Hb76F3m8znNESbtwP_I"/>
+                         src="ChatGPT Image Jan 1, 2026, 08_57_27 PM.png"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
                     <div class="absolute top-4 right-4">
                         <span class="bg-primary/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full uppercase tracking-wide">Design</span>
@@ -930,7 +933,7 @@
                 <h3 class="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-text-main-light dark:text-white mb-4 sm:mb-6 tracking-tight font-bold">
                     Tous nos <span class="text-primary dark:text-secondary">corps de métier</span>
                 </h3>
-                <p class="text-base sm:text-lg text-text-main-light/70 dark:text-gray-400 max-w-2xl mx-auto">
+                <p class="text-lg sm:text-xl md:text-2xl text-text-main-light/70 dark:text-gray-400 max-w-2xl mx-auto">
                     Une expertise complète pour transformer vos espaces avec des finitions d'exception
                 </p>
             </div>
@@ -1257,13 +1260,13 @@
                 <p class="text-text-main-light/70 dark:text-gray-400 text-sm leading-relaxed mb-4">
                     Plus de 10 ans d'expérience dans la transformation et la rénovation à Agadir. Équipe d'architectes et d'artisans certifiés.
                 </p>
-                <ul class="space-y-2 text-sm text-text-main-light/60 dark:text-gray-500">
+                <ul class="space-y-2 text-xs text-text-main-light/60 dark:text-gray-500">
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         500+ projets réalisés
                     </li>
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         Références prestigieuses
                     </li>
                 </ul>
@@ -1278,14 +1281,14 @@
                 <p class="text-text-main-light/70 dark:text-gray-400 text-sm leading-relaxed mb-4">
                     Matériaux nobles sélectionnés avec soin. Garantie décennale sur tous nos travaux.
                 </p>
-                <ul class="space-y-2 text-sm text-text-main-light/60 dark:text-gray-500">
+                <ul class="space-y-2 text-xs text-text-main-light/60 dark:text-gray-500">
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
-                        Zellige & Tadelakt authentiques
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
+                        Zellige et Tadelakt
                     </li>
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
-                        Normes marocaines & européennes
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
+                        Normes Internationales
                     </li>
                 </ul>
             </div>
@@ -1299,13 +1302,13 @@
                 <p class="text-text-main-light/70 dark:text-gray-400 text-sm leading-relaxed mb-4">
                     Devis détaillé sans surprise. Suivi de chantier en temps réel via plateforme digitale.
                 </p>
-                <ul class="space-y-2 text-sm text-text-main-light/60 dark:text-gray-500">
+                <ul class="space-y-2 text-xs text-text-main-light/60 dark:text-gray-500">
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         Communication claire
                     </li>
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         Pas de coûts cachés
                     </li>
                 </ul>
@@ -1320,13 +1323,13 @@
                 <p class="text-text-main-light/70 dark:text-gray-400 text-sm leading-relaxed mb-4">
                     Planning rigoureux et respecté. Organisation optimisée des chantiers.
                 </p>
-                <ul class="space-y-2 text-sm text-text-main-light/60 dark:text-gray-500">
+                <ul class="space-y-2 text-xs text-text-main-light/60 dark:text-gray-500">
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         Livraison dans les temps
                     </li>
                     <li class="flex items-center">
-                        <span class="material-symbols-outlined text-primary text-sm mr-2">check_circle</span>
+                        <span class="material-symbols-outlined text-primary text-xs mr-2">check_circle</span>
                         Coordination efficace
                     </li>
                 </ul>
@@ -1460,7 +1463,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-secondary/50 transform -translate-y-1/2"></div>
+                <div class="hidden lg:block absolute top-1/2 right-0 w-8 h-0.5 bg-secondary/50 transform translate-x-1/2 -translate-y-1/2 z-10"></div>
             </div>
 
             <!-- Étape 2 -->
@@ -1482,7 +1485,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-secondary/50 transform -translate-y-1/2"></div>
+                <div class="hidden lg:block absolute top-1/2 right-0 w-8 h-0.5 bg-secondary/50 transform translate-x-1/2 -translate-y-1/2 z-10"></div>
             </div>
 
             <!-- Étape 3 -->
@@ -1504,7 +1507,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-secondary/50 transform -translate-y-1/2"></div>
+                <div class="hidden lg:block absolute top-1/2 right-0 w-8 h-0.5 bg-secondary/50 transform translate-x-1/2 -translate-y-1/2 z-10"></div>
             </div>
 
             <!-- Étape 4 -->
@@ -1663,7 +1666,7 @@
 
         <!-- Bottom Bar -->
         <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-white/70">
-            <p>© 2025 DARNÉO. Tous droits réservés.</p>
+            <p>© <span id="copyright-year"></span> DARNÉO. Tous droits réservés.</p>
             <div class="flex items-center gap-6">
                 <a class="hover:text-secondary transition-colors" href="mentions-legales.html">Mentions Légales</a>
                 <a class="hover:text-secondary transition-colors" href="politique-confidentialite.html">Politique de Confidentialité</a>
@@ -1925,6 +1928,16 @@
             if (!modal.classList.contains('hidden')) {
                 closeExpertiseModal();
             }
+        }
+    });
+</script>
+
+<!-- Auto-update copyright year -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const yearElement = document.getElementById('copyright-year');
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
         }
     });
 </script>

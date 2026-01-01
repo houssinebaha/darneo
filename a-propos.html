@@ -19,11 +19,13 @@
     
     <!-- Security Headers -->
     <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
-    <meta http-equiv="X-Frame-Options" content="DENY"/>
+    <!-- X-Frame-Options doit être dans les headers HTTP, pas dans meta -->
+    <!-- <meta http-equiv="X-Frame-Options" content="DENY"/> -->
     <meta http-equiv="X-XSS-Protection" content="1; mode=block"/>
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
     <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()"/>
-    <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/>
+    <!-- Content Security Policy désactivé pour développement local -->
+    <!-- <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/> -->
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='5' y='5' width='90' height='90' rx='18' fill='%23C46A3A'/%3E%3Cpath d='M50 15 L30 40 L70 40 Z' fill='white'/%3E%3Crect x='30' y='40' width='40' height='35' fill='white' rx='2'/%3E%3Crect x='42' y='55' width='16' height='20' fill='%23C46A3A' rx='1'/%3E%3C/svg%3E"/>
@@ -660,7 +662,7 @@
 
         <!-- Bottom Bar -->
         <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-white/70">
-            <p>© 2025 DARNÉO. Tous droits réservés.</p>
+            <p>© <span id="copyright-year"></span> DARNÉO. Tous droits réservés.</p>
             <div class="flex items-center gap-6">
                 <a class="hover:text-secondary transition-colors" href="mentions-legales.html">Mentions Légales</a>
                 <a class="hover:text-secondary transition-colors" href="politique-confidentialite.html">Politique de Confidentialité</a>
@@ -697,6 +699,16 @@
                 }
             }
         });
+    });
+</script>
+
+<!-- Auto-update copyright year -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const yearElement = document.getElementById('copyright-year');
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
     });
 </script>
 

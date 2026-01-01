@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Services de Rénovation DARNÉO | Intérieur, Extérieur, Clé en Main dans la Région d'Agadir</title>
+    <meta name="description" content="Découvrez tous nos services de rénovation dans la région d'Agadir et ses environs : rénovation intérieure, extérieure, design d'intérieur et rénovation clé en main. Devis gratuit."/>
+    <link rel="canonical" href="https://www.darneo.ma/services.html"/>
+    <!-- Language and Region -->
+    <link rel="alternate" hreflang="fr-MA" href="https://www.darneo.ma/services.html"/>
+    <link rel="alternate" hreflang="fr" href="https://www.darneo.ma/services.html"/>
+    <link rel="alternate" hreflang="x-default" href="https://www.darneo.ma/services.html"/>
+    <meta name="geo.region" content="MA-AGD"/>
+    <meta name="geo.placename" content="Agadir"/>
+    <meta name="geo.position" content="30.4278;-9.5981"/>
+    <meta name="ICBM" content="30.4278, -9.5981"/>
+
+
+    
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
+    <!-- X-Frame-Options doit être dans les headers HTTP, pas dans meta -->
+    <!-- <meta http-equiv="X-Frame-Options" content="DENY"/> -->
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block"/>
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()"/>
+    <!-- Content Security Policy désactivé pour développement local -->
+    <!-- <meta name="Content-Security-Policy" content="..."/> -->
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='5' y='5' width='90' height='90' rx='18' fill='%23C46A3A'/%3E%3Cpath d='M50 15 L30 40 L70 40 Z' fill='white'/%3E%3Crect x='30' y='40' width='40' height='35' fill='white' rx='2'/%3E%3Crect x='42' y='55' width='16' height='20' fill='%23C46A3A' rx='1'/%3E%3C/svg%3E"/>
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='5' y='5' width='90' height='90' rx='18' fill='%23C46A3A'/%3E%3Cpath d='M50 15 L30 40 L70 40 Z' fill='white'/%3E%3Crect x='30' y='40' width='40' height='35' fill='white' rx='2'/%3E%3Crect x='42' y='55' width='16' height='20' fill='%23C46A3A' rx='1'/%3E%3C/svg%3E"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#C46A3A",
+                        secondary: "#D6B98C",
+                        "secondary-hover": "#C5A87B",
+                        "background-light": "#F6F1EA",
+                        "background-dark": "#1C1C1C",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#2A2A2A",
+                        "surface-elevated": "#EFE8DE",
+                        "text-main-light": "#2E2E2C",
+                        "text-main-dark": "#F6F1EA",
+                        "accent": "#D6B98C",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Plus Jakarta Sans'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        'lg': '0.5rem',
+                        'xl': '1rem',
+                    },
+                },
+            },
+        };
+    </script>
+
+        <style>
+        html { scroll-behavior: smooth; }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F6F1EA;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C46A3A;
+            border-radius: 4px;
+        }
+
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .pattern-overlay {
+            background-image: radial-gradient(#D6B98C 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.1;
+        }
+
+        /* Centrer toutes les icônes Material Symbols */
+        .material-symbols-outlined {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            line-height: 1 !important;
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        /* Assurer le centrage parfait dans les conteneurs flex */
+        .flex.items-center.justify-center .material-symbols-outlined,
+        div.flex.items-center.justify-center .material-symbols-outlined {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            text-align: center !important;
+        }
+        
+        /* Centrage spécifique pour les icônes dans les conteneurs carrés */
+        .w-16.h-16 .material-symbols-outlined,
+        .w-10.h-10 .material-symbols-outlined,
+        .w-12.h-12 .material-symbols-outlined,
+        .w-14.h-14 .material-symbols-outlined {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1 !important;
+        }        
+        /* Force le centrage dans les conteneurs flex avec bg-orange */
+        div.flex.items-center.justify-center.bg-orange-100 .material-symbols-outlined,
+        div.flex.items-center.justify-center.bg-orange-900 .material-symbols-outlined,
+        div.flex.items-center.justify-center[class*="bg-orange"] .material-symbols-outlined {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 auto !important;
+            padding: 0 !important;
+            line-height: 1 !important;
+            text-align: center !important;
+            position: relative !important;
+        }
+        /* Style très spécifique pour forcer le centrage parfait des icônes Material Symbols */
+        .w-16.h-16 .material-symbols-outlined,
+        .w-10.h-10 .material-symbols-outlined,
+        .w-12.h-12 .material-symbols-outlined,
+        .w-14.h-14 .material-symbols-outlined {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1 !important;
+            text-align: center !important;
+            font-size: inherit !important;
+        }
+        
+        /* Forcer le centrage du conteneur lui-même */
+        .w-16.h-16.flex.items-center.justify-center,
+        .w-10.h-10.flex.items-center.justify-center,
+        .w-12.h-12.flex.items-center.justify-center,
+        .w-14.h-14.flex.items-center.justify-center {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+        }
+
+                
+        
+        
+    </style>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.darneo.ma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Services",
+      "item": "https://www.darneo.ma/services.html"
+    }
+  ]
+}
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-body transition-colors duration-300">
+
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-primary/10 dark:border-surface-light/10">
+    <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <!-- Logo -->
+            <a href="index.html" class="flex-shrink-0 flex items-center gap-3 group">
+                <div class="w-10 h-10 flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-full h-full">
+                        <!-- Fond orange arrondi -->
+                        <rect x="5" y="5" width="90" height="90" rx="18" fill="#C46A3A"/>
+                        <!-- Design moderne : Maison stylisée avec toit pointu et base carrée -->
+                        <!-- Toit triangulaire -->
+                        <path d="M50 15 L30 40 L70 40 Z" fill="white"/>
+                        <!-- Corps de la maison -->
+                        <rect x="30" y="40" width="40" height="35" fill="white" rx="2"/>
+                        <!-- Porte rectangulaire -->
+                        <rect x="42" y="55" width="16" height="20" fill="#C46A3A" rx="1"/>
+                    </svg>
+                </div>
+                <span class="font-display font-bold text-2xl tracking-tight text-primary dark:text-secondary uppercase">DARNÉO</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Accueil</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="a-propos.html">À Propos</a>
+                <a class="text-sm font-medium text-primary font-semibold" href="services.html">Services</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="realisations.html">Réalisations</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="blog.html">Blog</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+            </div>
+
+            <!-- CTA -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a class="flex items-center text-sm font-semibold opacity-80 hover:opacity-100 transition-opacity" href="tel:+212664341918">
+                    <span class="material-symbols-outlined text-lg mr-2">call</span>
+                    +212664341918
+                </a>
+                <a class="bg-primary hover:bg-primary/90 text-white px-7 py-3 rounded-lg text-sm font-semibold transition-all duration-200 shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 flex items-center" href="https://wa.me/212664341918" target="_blank" rel="noopener noreferrer">
+                    Contactez-nous
+                    <span class="material-symbols-outlined text-sm ml-2">arrow_forward</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center">
+                <button class="text-primary dark:text-white p-2" onclick="toggleMobileMenu()">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-primary/10">
+        <div class="px-4 py-4 gap-y-3">
+            <a class="block text-sm font-medium hover:text-primary transition-colors py-2" href="index.html">Accueil</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors py-2" href="a-propos.html">À Propos</a>
+            <a class="block text-sm font-medium text-primary font-semibold py-2" href="services.html">Services</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors py-2" href="realisations.html">Réalisations</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors py-2" href="blog.html">Blog</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors py-2" href="contact.html">Contact</a>
+            <a class="block bg-primary text-white px-6 py-3 rounded-lg text-sm font-medium text-center mt-4" href="https://wa.me/212664341918" target="_blank" rel="noopener noreferrer">
+                Contactez-nous
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative bg-primary py-24 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute inset-0 pattern-overlay pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10 text-center">
+        <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+            Nos Services de Rénovation<br/>dans la Région d'Agadir
+        </h1>
+        <p class="text-white/90 text-lg md:text-xl max-w-3xl mx-auto font-light leading-relaxed">
+            De la rénovation complète à la décoration d'intérieur, DARNÉO vous accompagne dans tous vos projets de transformation d'espaces.
+        </p>
+    </div>
+</section>
+
+<!-- Services Principaux -->
+<section class="py-24 px-4 sm:px-6 bg-surface-light dark:bg-background-dark">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12 sm:mb-16">
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-primary dark:text-white font-bold mb-3 sm:mb-4 px-4">Nos Services Principaux</h2>
+            <div class="h-1 w-16 sm:w-20 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 lg:gap-10 mb-16">
+            <!-- Service 1 -->
+            <div class="bg-surface-elevated dark:bg-surface-dark p-6 sm:p-8 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-4 sm:mb-6 flex-shrink-0">
+                    <span class="material-symbols-outlined text-primary text-3xl sm:text-4xl">home</span>
+                </div>
+                <h3 class="font-display font-bold text-xl sm:text-2xl mb-3 sm:mb-4 dark:text-white">Rénovation Intérieure</h3>
+                <p class="text-text-main-light/70 dark:text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base flex-grow">
+                    Transformez l'intérieur de votre maison, appartement ou espace commercial avec nos services de rénovation intérieure complète. Nous gérons tous les travaux : plomberie, électricité, peinture, carrelage, parquet, isolation, et finitions.
+                </p>
+                <ul class="gap-y-2 mb-4 sm:mb-6 text-xs sm:text-sm text-text-main-light/70 dark:text-gray-400">
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Rénovation complète d'appartements et maisons</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Création de salles de bain spa</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Aménagement de cuisines sur mesure</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Pose de Zellige et Tadelakt</span>
+                    </li>
+                </ul>
+                <a href="devis.html" class="inline-flex items-center text-primary font-semibold text-sm sm:text-base hover:gap-2 transition-all mt-auto">
+                    Demander un devis
+                    <span class="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                </a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-surface-elevated dark:bg-surface-dark p-6 sm:p-8 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-4 sm:mb-6 flex-shrink-0">
+                    <span class="material-symbols-outlined text-primary text-3xl sm:text-4xl">apartment</span>
+                </div>
+                <h3 class="font-display font-bold text-xl sm:text-2xl mb-3 sm:mb-4 dark:text-white">Rénovation Extérieure</h3>
+                <p class="text-text-main-light/70 dark:text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base flex-grow">
+                    Donnez une nouvelle vie à la façade de votre bâtiment, créez des terrasses et jardins d'exception, ou rénovez vos espaces extérieurs avec DARNÉO.
+                </p>
+                <ul class="gap-y-2 mb-4 sm:mb-6 text-xs sm:text-sm text-text-main-light/70 dark:text-gray-400">
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Rénovation de façades</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Création de terrasses et patios</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Aménagement de jardins et espaces verts</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Rénovation de toitures</span>
+                    </li>
+                </ul>
+                <a href="devis.html" class="inline-flex items-center text-primary font-semibold text-sm sm:text-base hover:gap-2 transition-all mt-auto">
+                    Demander un devis
+                    <span class="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                </a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-surface-elevated dark:bg-surface-dark p-6 sm:p-8 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-4 sm:mb-6 flex-shrink-0">
+                    <span class="material-symbols-outlined text-primary text-3xl sm:text-4xl">palette</span>
+                </div>
+                <h3 class="font-display font-bold text-xl sm:text-2xl mb-3 sm:mb-4 dark:text-white">Design & Décoration Intérieure</h3>
+                <p class="text-text-main-light/70 dark:text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base flex-grow">
+                    Nos architectes d'intérieur créent des espaces uniques qui reflètent votre personnalité, alliant esthétique moderne et authenticité marocaine.
+                </p>
+                <ul class="gap-y-2 mb-4 sm:mb-6 text-xs sm:text-sm text-text-main-light/70 dark:text-gray-400">
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Conception de plans 3D</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Sélection de mobilier et décoration</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Choix des couleurs et matériaux</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Éclairage design</span>
+                    </li>
+                </ul>
+                <a href="devis.html" class="inline-flex items-center text-primary font-semibold text-sm sm:text-base hover:gap-2 transition-all mt-auto">
+                    Demander un devis
+                    <span class="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                </a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-surface-elevated dark:bg-surface-dark p-6 sm:p-8 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-4 sm:mb-6 flex-shrink-0">
+                    <span class="material-symbols-outlined text-primary text-3xl sm:text-4xl">key</span>
+                </div>
+                <h3 class="font-display font-bold text-xl sm:text-2xl mb-3 sm:mb-4 dark:text-white">Rénovation Clé en Main</h3>
+                <p class="text-text-main-light/70 dark:text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base flex-grow">
+                    Confiez-nous votre projet de A à Z : de la conception à la livraison, DARNÉO s'occupe de tout. Vous n'avez qu'à emménager dans votre espace transformé.
+                </p>
+                <ul class="gap-y-2 mb-4 sm:mb-6 text-xs sm:text-sm text-text-main-light/70 dark:text-gray-400">
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Étude complète du projet</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Gestion administrative</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Coordination de tous les corps de métier</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="material-symbols-outlined text-primary text-sm mr-2 mt-0.5 flex-shrink-0">check</span>
+                        <span>Garantie décennale</span>
+                    </li>
+                </ul>
+                <a href="devis.html" class="inline-flex items-center text-primary font-semibold text-sm sm:text-base hover:gap-2 transition-all mt-auto">
+                    Demander un devis
+                    <span class="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA Final -->
+<section class="py-24 px-4 sm:px-6 bg-primary text-white">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Quel Service Vous Intéresse ?</h2>
+        <p class="text-white/90 text-lg mb-10 leading-relaxed">
+            Contactez-nous pour discuter de votre projet et recevoir un devis personnalisé.
+        </p>
+        <a href="devis.html" class="inline-flex items-center bg-white text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-secondary hover:text-primary transition-all duration-200 shadow-lg hover:shadow-xl">
+            Demander un devis gratuit
+            <span class="material-symbols-outlined text-xl ml-2">arrow_forward</span>
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-white pt-20 pb-10 px-6 sm:px-10 lg:px-20 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5 pointer-events-none pattern-overlay"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
+            <!-- Brand Column -->
+            <div class="flex flex-col gap-6">
+                <div class="flex flex-col gap-2">
+                    <a class="inline-block" href="index.html">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-full h-full">
+                                    <!-- Fond blanc arrondi pour footer -->
+                                    <rect x="5" y="5" width="90" height="90" rx="18" fill="white"/>
+                                    <!-- Design moderne : Maison stylisée avec toit pointu et base carrée -->
+                                    <!-- Toit triangulaire -->
+                                    <path d="M50 15 L30 40 L70 40 Z" fill="#C46A3A"/>
+                                    <!-- Corps de la maison -->
+                                    <rect x="30" y="40" width="40" height="35" fill="#C46A3A" rx="2"/>
+                                    <!-- Porte rectangulaire -->
+                                    <rect x="42" y="55" width="16" height="20" fill="white" rx="1"/>
+                                </svg>
+                            </div>
+                            <h2 class="text-2xl font-extrabold tracking-tight text-white uppercase font-display">DARNÉO</h2>
+                        </div>
+                    </a>
+                    <p class="text-white/80 text-sm leading-relaxed max-w-xs font-light">
+                        Rénovation et Architecture d'Intérieur.<br/>
+                        L'art de vivre marocain, l'exigence européenne.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Navigation Column -->
+            <div class="flex flex-col gap-6">
+                <h3 class="text-xs font-bold tracking-widest text-white/60 uppercase">Explorer</h3>
+                <nav class="flex flex-col gap-3">
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="index.html">Accueil</a>
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="a-propos.html">À Propos</a>
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="services.html">Services</a>
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="realisations.html">Réalisations</a>
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="blog.html">Blog</a>
+                    <a class="text-white hover:text-secondary transition-colors duration-300 text-sm font-medium" href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="flex flex-col gap-6">
+                <h3 class="text-xs font-bold tracking-widest text-white/60 uppercase">Nous Contacter</h3>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3 text-white">
+                        <span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">location_on</span>
+                        <div class="flex flex-col text-sm font-light leading-relaxed">
+                            <span>I603 Avenue El Aaz, Tilila Agadir</span>
+                        </div>
+                    </div>
+                    <a class="flex items-center gap-3 text-white group" href="tel:+212664341918">
+                        <span class="material-symbols-outlined text-secondary text-[20px] group-hover:text-white transition-colors">call</span>
+                        <span class="text-sm font-light group-hover:text-secondary transition-colors">+212664341918</span>
+                    </a>
+                    <a class="flex items-center gap-3 text-white group" href="mailto:contact@darneo.ma">
+                        <span class="material-symbols-outlined text-secondary text-[20px] group-hover:text-white transition-colors">mail</span>
+                        <span class="text-sm font-light group-hover:text-secondary transition-colors">contact@darneo.ma</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Socials Column -->
+            <div class="flex flex-col gap-6">
+                <h3 class="text-xs font-bold tracking-widest text-white/60 uppercase">Suivez-nous</h3>
+                <div class="flex gap-4">
+                    <a aria-label="Instagram" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-secondary hover:border-secondary hover:text-primary transition-all duration-300" href="https://www.instagram.com/darneo.ma/" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a aria-label="LinkedIn" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-secondary hover:border-secondary hover:text-primary transition-all duration-300" href="https://www.linkedin.com/company/dar-neo/" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a aria-label="Facebook" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-secondary hover:border-secondary hover:text-primary transition-all duration-300" href="https://www.facebook.com/darneo.ma" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385h-3.047v-3.47h3.047v-2.646c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385c5.737-.9 10.125-5.864 10.125-11.854z"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="text-white/60 text-xs mt-4 font-light">
+                    Inspirations quotidiennes et coulisses de nos chantiers.
+                </p>
+            </div>
+        </div>
+
+        <!-- Separator -->
+        <div class="h-px w-full bg-white/10 mb-8"></div>
+
+        <!-- Bottom Bar -->
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-white/70">
+            <p>© <span id="copyright-year"></span> DARNÉO. Tous droits réservés.</p>
+            <div class="flex items-center gap-6">
+                <a class="hover:text-secondary transition-colors" href="mentions-legales.html">Mentions Légales</a>
+                <a class="hover:text-secondary transition-colors" href="politique-confidentialite.html">Politique de Confidentialité</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+    function toggleMobileMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('hidden');
+    }
+</script>
+
+<!-- Auto-update copyright year -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const yearElement = document.getElementById('copyright-year');
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
+    });
+</script>
+
+</body>
+</html>
+

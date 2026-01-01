@@ -19,11 +19,13 @@
     
     <!-- Security Headers -->
     <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
-    <meta http-equiv="X-Frame-Options" content="DENY"/>
+    <!-- X-Frame-Options doit être dans les headers HTTP, pas dans meta -->
+    <!-- <meta http-equiv="X-Frame-Options" content="DENY"/> -->
     <meta http-equiv="X-XSS-Protection" content="1; mode=block"/>
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
     <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()"/>
-    <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/>
+    <!-- Content Security Policy désactivé pour développement local -->
+    <!-- <meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://wa.me https://fonts.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"/> -->
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='5' y='5' width='90' height='90' rx='18' fill='%23C46A3A'/%3E%3Cpath d='M50 15 L30 40 L70 40 Z' fill='white'/%3E%3Crect x='30' y='40' width='40' height='35' fill='white' rx='2'/%3E%3Crect x='42' y='55' width='16' height='20' fill='%23C46A3A' rx='1'/%3E%3C/svg%3E"/>
@@ -176,8 +178,32 @@
             text-align: center !important;
         }
 
-                
+        /* Centrage parfait pour le bouton submit-btn */
+        #submit-btn {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            gap: 0.5rem !important;
+        }
         
+        #submit-btn .material-symbols-outlined {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            position: static !important;
+        }
+        
+        #submit-btn > span:not(.material-symbols-outlined) {
+            display: inline-flex !important;
+            align-items: center !important;
+            line-height: 1.5 !important;
+            position: static !important;
+        }
         
     </style>
     <!-- Breadcrumb Schema -->
@@ -342,10 +368,10 @@
                     <button 
                         type="submit" 
                         id="submit-btn" 
-                        class="group relative w-full bg-gradient-to-r from-primary to-primary/85 hover:from-primary/95 hover:to-primary/75 text-white py-6 rounded-xl font-semibold text-sm transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 flex items-center mt-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                        class="group relative w-full bg-gradient-to-r from-primary to-primary/85 hover:from-primary/95 hover:to-primary/75 text-white py-6 rounded-xl font-semibold text-sm transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 mt-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                         aria-label="Envoyer le formulaire de contact">
-                        <span class="whitespace-nowrap absolute left-1/2 -translate-x-1/2">Envoyer le message</span>
-                        <span class="material-symbols-outlined text-base transition-transform duration-300 group-hover:translate-x-1 absolute right-6">arrow_forward</span>
+                        <span class="whitespace-nowrap">Envoyer le message</span>
+                        <span class="material-symbols-outlined text-base transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
                     </button>
                     <p class="text-sm text-gray-500 dark:text-gray-400 text-center">
                         Nous vous répondons sous 24 h.
@@ -518,7 +544,7 @@
 
         <!-- Bottom Bar -->
         <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-white/70">
-            <p>© 2025 DARNÉO. Tous droits réservés.</p>
+            <p>© <span id="copyright-year"></span> DARNÉO. Tous droits réservés.</p>
             <div class="flex items-center gap-6">
                 <a class="hover:text-secondary transition-colors" href="mentions-legales.html">Mentions Légales</a>
                 <a class="hover:text-secondary transition-colors" href="politique-confidentialite.html">Politique de Confidentialité</a>
@@ -611,7 +637,7 @@
             const submitBtn = document.getElementById('submit-btn');
             if (submitBtn) {
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<span class="whitespace-nowrap absolute left-1/2 -translate-x-1/2">Envoi en cours...</span>';
+                submitBtn.innerHTML = '<span class="whitespace-nowrap">Envoi en cours...</span>';
             }
             
             // Create WhatsApp message (values already sanitized)
@@ -629,12 +655,22 @@
                 contactForm.reset();
                 if (submitBtn) {
                     submitBtn.disabled = false;
-                    submitBtn.innerHTML = '<span class="whitespace-nowrap absolute left-1/2 -translate-x-1/2">Envoyer le message</span> <span class="material-symbols-outlined text-base transition-transform duration-300 group-hover:translate-x-1 absolute right-6">arrow_forward</span>';
+                    submitBtn.innerHTML = '<span class="whitespace-nowrap">Envoyer le message</span> <span class="material-symbols-outlined text-base transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>';
                 }
                 if (messageCount) messageCount.textContent = '0';
             }, 2000);
         });
     }
+</script>
+
+<!-- Auto-update copyright year -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const yearElement = document.getElementById('copyright-year');
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
+    });
 </script>
 
 </body>
