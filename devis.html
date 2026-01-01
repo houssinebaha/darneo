@@ -649,12 +649,19 @@
     });
 
 // Auto-update copyright year
-document.addEventListener('DOMContentLoaded', function() {
-    const yearElement = document.getElementById('copyright-year');
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
+(function() {
+    function updateYear() {
+        const yearElement = document.getElementById('copyright-year');
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
     }
-});
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', updateYear);
+    } else {
+        updateYear();
+    }
+})();
 </script>
 
 </body>

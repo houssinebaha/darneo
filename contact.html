@@ -665,12 +665,19 @@
 
 <!-- Auto-update copyright year -->
 <script>
-    document.addEventListener('DOMContentLoaded', function() {
+(function() {
+    function updateYear() {
         const yearElement = document.getElementById('copyright-year');
         if (yearElement) {
             yearElement.textContent = new Date().getFullYear();
         }
-    });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', updateYear);
+    } else {
+        updateYear();
+    }
+})();
 </script>
 
 </body>
