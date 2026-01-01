@@ -183,6 +183,7 @@
             justify-content: center !important;
             text-align: center !important;
             gap: 0.5rem !important;
+            flex-direction: row !important;
         }
         
         #submit-btn .material-symbols-outlined {
@@ -193,12 +194,19 @@
             line-height: 1 !important;
             margin: 0 !important;
             padding: 0 !important;
+            flex-shrink: 0 !important;
         }
         
         #submit-btn > span:not(.material-symbols-outlined) {
             display: inline-flex !important;
             align-items: center !important;
             line-height: 1.5 !important;
+            flex-shrink: 0 !important;
+        }
+        
+        /* Forcer le centrage de tous les enfants */
+        #submit-btn * {
+            vertical-align: middle !important;
         }
         
     </style>
