@@ -184,29 +184,42 @@
             text-align: center !important;
             gap: 0.5rem !important;
             flex-direction: row !important;
+            padding: 0.75rem 1.5rem !important;
+            min-height: 48px !important;
+            height: auto !important;
+            box-sizing: border-box !important;
         }
         
         #submit-btn .material-symbols-outlined {
             display: inline-flex !important;
             align-items: center !important;
             justify-content: center !important;
-            vertical-align: middle !important;
+            font-size: 1.25rem !important;
             line-height: 1 !important;
             margin: 0 !important;
             padding: 0 !important;
             flex-shrink: 0 !important;
+            vertical-align: middle !important;
+            height: auto !important;
+            width: auto !important;
         }
         
         #submit-btn > span:not(.material-symbols-outlined) {
             display: inline-flex !important;
             align-items: center !important;
+            justify-content: center !important;
             line-height: 1.5 !important;
             flex-shrink: 0 !important;
+            vertical-align: middle !important;
+            height: auto !important;
+            margin: 0 !important;
+            padding: 0 !important;
         }
         
-        /* Forcer le centrage de tous les enfants */
+        /* Assurer que tous les enfants sont centrés */
         #submit-btn * {
             vertical-align: middle !important;
+            box-sizing: border-box !important;
         }
         
     </style>
@@ -486,9 +499,9 @@
                 </div>
 
                 <!-- Submit Button -->
-                <button type="submit" id="submit-btn" class="w-full bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-6" style="padding: 0.5rem 1rem; font-size: 0.875rem;">
-                    <span class="material-symbols-outlined flex items-center justify-center" style="font-size: 1rem; line-height: 1;">send</span>
-                    <span class="flex items-center justify-center">Envoyer ma demande de devis</span>
+                <button type="submit" id="submit-btn" class="w-full bg-primary hover:bg-primary/90 text-white px-4 py-3 rounded-lg font-semibold text-base transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-6">
+                    <span class="material-symbols-outlined">send</span>
+                    <span>Envoyer ma demande de devis</span>
                 </button>
                 <p class="text-sm text-gray-500 dark:text-gray-400 text-center">
                     Nous vous répondrons sous 48 h avec un devis détaillé et personnalisé.
@@ -640,7 +653,7 @@
         window.open(whatsappUrl, '_blank');
         
         // Show success message
-        submitBtn.innerHTML = '<span class="material-symbols-outlined flex items-center justify-center" style="font-size: 1rem; line-height: 1; vertical-align: middle;">check_circle</span><span class="flex items-center justify-center">Demande envoyée !</span>';
+        submitBtn.innerHTML = '<span class="material-symbols-outlined">check_circle</span><span>Demande envoyée !</span>';
         submitBtn.classList.remove('bg-primary', 'hover:bg-primary/90');
         submitBtn.classList.add('bg-green-600', 'hover:bg-green-700');
         submitBtn.disabled = true;
@@ -649,7 +662,7 @@
         setTimeout(() => {
             form.reset();
             descriptionCount.textContent = '0';
-            submitBtn.innerHTML = '<span class="material-symbols-outlined flex items-center justify-center" style="font-size: 1rem; line-height: 1; vertical-align: middle;">send</span><span class="flex items-center justify-center">Envoyer ma demande de devis</span>';
+            submitBtn.innerHTML = '<span class="material-symbols-outlined">send</span><span>Envoyer ma demande de devis</span>';
             submitBtn.classList.remove('bg-green-600', 'hover:bg-green-700');
             submitBtn.classList.add('bg-primary', 'hover:bg-primary/90');
             submitBtn.disabled = false;
