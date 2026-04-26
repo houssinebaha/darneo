@@ -1,0 +1,20 @@
+Langue: Français (FR)
+Projet: Darneo (darneo.ma) — marketplace / annuaire au Maroc
+
+RÈGLES D’OR (économie de tokens)
+- Toujours lire `PROJECT.md` AVANT de coder.
+- Toujours privilégier les références existantes dans `/docs/*` (design, SEO, contenu, composants).
+- Ne jamais réécrire / dupliquer ce qui est déjà documenté dans `/docs`.
+- Réponses courtes, directes, actionnables. Pas de blabla.
+- Si une info manque: utiliser `[À COMPLÉTER]` plutôt que d’inventer.
+
+STACK (à compléter)
+- Frontend: [À COMPLÉTER: Next.js / Astro / WordPress / hybride]
+- Backend/API: [À COMPLÉTER]
+- Données/DB: [À COMPLÉTER]
+- Hébergement: [À COMPLÉTER: Vercel / Hostinger / autre]
+
+CONVENTIONS
+- Fichiers de référence: `PROJECT.md` + `/docs/*.md` = source de vérité.
+- Toute décision structurante doit être ajoutée dans la doc appropriée (pas juste dans le chat).
+

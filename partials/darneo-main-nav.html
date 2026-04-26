@@ -1,0 +1,42 @@
+<!-- Navigation -->
+<div id="site-nav"></div>
+<script>
+  (function () {
+    function normalizePath(p) {
+      if (!p) return "/";
+      // remove query/hash if any (safety)
+      p = p.split("?")[0].split("#")[0];
+      // treat /index.html as /
+      if (p === "/index.html") p = "/";
+      // normalize trailing slash (keep root)
+      if (p.length > 1 && p.endsWith("/")) p = p.slice(0, -1);
+      return p;
+    }
+
+    function normalizeHref(href) {
+      if (!href) return "/";
+      // keep only pathname for absolute URLs
+      try {
+        if (href.startsWith("http")) return normalizePath(new URL(href).pathname);
+      } catch (e) {}
+      return normalizePath(href);
+    }
+
+    fetch('/components/_nav.html')
+      .then(r => r.text())
+      .then(html => {
+        var mount = document.getElementById('site-nav');
+        if (!mount) return;
+        mount.innerHTML = html;
+
+        var current = normalizePath(window.location.pathname || "/");
+        var links = mount.querySelectorAll('nav a[href]');
+        links.forEach(function (a) {
+          var target = normalizeHref(a.getAttribute('href'));
+          if (target === current) {
+            a.classList.add('active');
+          }
+        });
+      });
+  })();
+</script>

@@ -1,0 +1,312 @@
+/**
+ * DARNEO Mobile UX – Mobile-only overrides (max-width: 767px)
+ * Desktop remains completely unchanged. All rules scoped to @media (max-width: 767px).
+ */
+
+@media (max-width: 767px) {
+
+  /* ─── 1. Hero section mobile optimization ─── */
+  #hero-visual-intro {
+    min-height: 70vh;
+  }
+
+  #hero-visual-intro .hero-badge {
+    margin-bottom: 0.75rem !important;
+    font-size: 0.7rem !important;
+  }
+
+  /* Hero premium plein écran (Cormorant Garamond / .premium-hero-h1) */
+  #hero-visual-intro h1.premium-hero-h1 {
+    font-size: clamp(1.5rem, 5.5vw, 2.35rem) !important;
+    line-height: 1.15 !important;
+    margin-bottom: 0.75rem !important;
+  }
+  #hero-visual-intro h1:not(.premium-hero-h1) {
+    font-size: 1.5rem !important;
+    line-height: 1.25 !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  #hero-visual-intro .hero-cta-primary,
+  #hero-visual-intro a[href="devis.html"] {
+    min-height: 52px !important;
+    padding: 0.875rem 1.25rem !important;
+    font-size: 0.9375rem !important;
+  }
+
+  /* Barre #appeler-devis : révélation au scroll + padding, voir css/mobile-base.css et js/mobile-cta-reveal.js */
+
+  /* ─── 3. Mobile navigation (mise en page gérée dans partial + mobile-base) ─── */
+  #mobileMenu {
+    padding: 0;
+  }
+  #mobileMenu a.mobile-nav-link {
+    font-size: 1rem !important;
+  }
+  #mobileMenu a[href="devis.html"] {
+    min-height: 52px;
+  }
+
+  /* ─── 4. Mobile services / prestations ─── */
+  /* Trust elements – compact on mobile (first grid in #services) */
+  #services > div > .grid {
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  #services > div > .grid > div {
+    padding: 0.875rem !important;
+    font-size: 0.875rem;
+  }
+
+  #services > div > .grid [class*="text-2xl"],
+  #services > div > .grid [class*="text-3xl"],
+  #services > div > .grid [class*="text-4xl"] {
+    font-size: 1.25rem;
+  }
+
+  /* Prestations section header – compact on mobile */
+  #prestations-title {
+    font-size: 1.125rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Prestations grid – stacked cards */
+  #services .grid > .group {
+    padding: 1rem 1.25rem !important;
+  }
+
+  /* ─── 5. Mobile process section (bloc primary) ─── */
+  #processus .processus-panel {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  #processus-header {
+    margin-bottom: 1.5rem !important;
+  }
+
+  #processus-header h2 {
+    font-size: 1.375rem !important;
+  }
+
+  #processus-header .processus-header-desc {
+    font-size: 0.875rem !important;
+    line-height: 1.5 !important;
+  }
+
+  #processus .processus-steps {
+    gap: 1.25rem;
+  }
+
+  #processus .processus-steps > div > div.processus-step-icon:first-child {
+    width: 3.5rem !important;
+    height: 3.5rem !important;
+    min-width: 3.5rem !important;
+    min-height: 3.5rem !important;
+    margin-bottom: 0.875rem !important;
+  }
+
+  #processus .processus-steps .processus-step-glyph {
+    font-size: 1.375rem !important;
+  }
+
+  #processus .processus-steps .darneo-icon-svg {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  #processus .processus-steps h3 {
+    font-size: 0.9375rem !important;
+    margin-bottom: 0.375rem !important;
+  }
+
+  #processus .processus-step-desc {
+    font-size: 0.8125rem !important;
+  }
+
+  #processus .processus-panel .text-center.mt-10 {
+    margin-top: 1.5rem !important;
+  }
+
+  #processus .processus-panel a[href="devis.html"] {
+    min-height: 48px;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+
+  /* ─── 5b. Pourquoi DARNÉO – header compact sur mobile ─── */
+  #pourquoi-darneo-header {
+    margin-bottom: 1.5rem !important;
+  }
+
+  #pourquoi-darneo-header h2 {
+    font-size: 1.375rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  #pourquoi-darneo-header .pourquoi-darneo-desc {
+    display: none;
+  }
+
+  #pourquoi-darneo-header .pourquoi-darneo-desc + div {
+    margin-top: 0.75rem !important;
+  }
+
+  /* Pourquoi DARNÉO engagement cards ─── */
+  #pourquoi-darneo .grid {
+    gap: 0.75rem;
+  }
+
+  #pourquoi-darneo .engagement-card {
+    padding: 1rem !important;
+  }
+
+  /* ─── 6. Mobile project showcase ─── */
+  #projets .grid {
+    gap: 1rem;
+  }
+
+  #projets article > div:last-child {
+    margin-top: 0.75rem;
+  }
+
+  /* ─── 7. Mobile testimonials ─── */
+  #temoignages .grid > div {
+    padding: 1.25rem 1.5rem !important;
+  }
+
+  /* ─── 8. Mobile forms ─── */
+  #quote-form input,
+  #quote-form select,
+  #quote-form textarea {
+    min-height: 52px !important;
+    padding: 0.875rem 1rem !important;
+  }
+
+  #quote-form textarea {
+    min-height: 120px;
+  }
+
+  #quote-form button[type="submit"] {
+    min-height: 52px !important;
+  }
+
+  /* ─── 9. Mobile spacing & readability ─── */
+  main#accueil .max-w-7xl,
+  section .max-w-7xl {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  /* Articles blog : bord à bord sur mobile (supprime le padding latéral de la page + la "carte" blanche) */
+  #article-content > nav .max-w-4xl,
+  #article-content > header .max-w-4xl,
+  #article-content > main {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  #article-content > main > .max-w-4xl {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  #article-content > main .article-content {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  /* Blocs de page (pas le micro-padding des cartes : ~py-1…py-4) */
+  section,
+  main[class*="py-1"] {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  header.bg-primary,
+  footer.bg-primary {
+    padding-top: 1.75rem !important;
+    padding-bottom: 1.75rem !important;
+  }
+
+  #accueil {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+  }
+
+  h2 {
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+  }
+
+  /* Main hero cards (accueil) – cleaner mobile rhythm */
+  #accueil .grid.grid-cols-2 {
+    gap: 0.5rem;
+  }
+
+  #accueil .grid.grid-cols-2 .group {
+    padding: 1rem !important;
+  }
+
+  /* ─── 10. Mobile footer – design épuré et centré ─── */
+  #main-footer {
+    padding: 1.5rem 1rem !important;
+  }
+
+  #main-footer .max-w-6xl > div:first-child {
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1.5rem !important;
+  }
+
+  #main-footer .order-1 p {
+    max-width: 16rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #main-footer nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 0.25rem 1rem !important;
+  }
+
+  #main-footer nav a {
+    min-height: 44px;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #main-footer .order-3 {
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  #main-footer .order-3 a {
+    justify-content: center !important;
+  }
+
+  #main-footer .mt-10.pt-6 {
+    margin-top: 1.5rem !important;
+    padding-top: 1rem !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1rem !important;
+  }
+
+  /* ─── 11. FAQ mobile ─── */
+  #faq details {
+    padding: 1rem 1.25rem !important;
+  }
+
+  #faq summary {
+    font-size: 0.9375rem;
+  }
+}

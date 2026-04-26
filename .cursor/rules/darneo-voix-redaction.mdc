@@ -1,0 +1,28 @@
+---
+description: Voix éditoriale et ton DARNÉO (darneo.ma) — à appliquer à tout texte utilisateur visible
+globs: "*.html", "*.md", "js/i18n-darneo.js", "articles-data.js"
+alwaysApply: false
+---
+
+# Rédaction DARNÉO — cohérence site
+
+Référence détaillée : `GUIDE_STYLE_ECRITURE_DARNEO.md` à la racine du dépôt. En résumé :
+
+## Obligatoire
+- **Vouvoiement** systématique (« vous », jamais « tu »).
+- **Marque** : `DARNÉO` (avec accent sur le E), pas `DarNeo` ni `Dar NEO` dans les textes et alts.
+- **Signature visuelle** (footer / accroches) : *Rénovation & architecture. L'art de vivre marocain, l'exigence européenne.* — ou variante du guide : *l'alliance du raffinement marocain et de l'exigence européenne* pour les blocs hero / valeurs.
+- **Alt du logo** (référence unique) : `DARNÉO · Rénovation et travaux` (aligné sur `index.html`).
+- **Ton** : professionnel, accessible, bienveillant ; phrases courtes (viser 15–25 mots) ; éviter le bourrage de mots-clés.
+
+## Formulations récurrentes
+- **Devis** : « devis gratuit sous 48h » (pas d’espace entre le nombre et **h** pour les délais : 24h, 48h, 48h ouvrées).
+- **Offre** : « rénovation clé en main », « coordination des corps de métier », « artisans partenaires / maâlems » (accent sur le â).
+- **Local** : ancrer naturellement **Agadir** et la région sans répétition mécanique.
+
+## À éviter
+- Titres H1 « catalogue » du type liste de mots-clés collés (ex. « Quartier, Agadir, DARNÉO » sans structure lisible).
+- Mélange € / `priceRange` non cohérent avec le Maroc : préférer **MAD** dans les données structurées quand c’est le positionnement du site.
+- Téléphone factice ou différent du numéro officiel dans JSON-LD.
+
+Lors d’une modification de copie sur une page, **harmoniser** avec les pages sœurs (même structure de titre, même formule de CTA).

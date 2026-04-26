@@ -1,0 +1,17 @@
+{
+  "name": "darneo-site",
+  "private": true,
+  "scripts": {
+    "dev:next": "npm run dev --prefix darneo-next-preview",
+    "stitch:fetch": "node scripts/fetch-stitch-from-url.mjs",
+    "build": "node build.js",
+    "build:blog": "node scripts/generate-blog.js",
+    "generate-articles": "node generate-articles.js",
+    "generate-blog": "node generate-blog.js",
+    "sitemap": "node scripts/generate-sitemap.js",
+    "preview": "python3 serve-local.py"
+  },
+  "devDependencies": {
+    "@google/stitch-sdk": "^0.1.0"
+  }
+}

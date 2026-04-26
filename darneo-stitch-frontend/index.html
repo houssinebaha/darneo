@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="DARNÉO — Rénovation et architecture d'intérieur à Agadir. Export Stitch assemblé : hero, expertise, services, projets, newsletter."/>
+<title>DARNEO — Rénovation sur mesure au Maroc</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries,typography"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/darneo-design-system.css"/>
+<link rel="stylesheet" href="../css/mobile-base.css"/>
+<link rel="stylesheet" href="../css/mobile-ux.css"/>
+<link rel="stylesheet" href="css/app.css"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+                        primary: "#1F1A17",
+                        secondary: "#B8966A",
+                        "secondary-hover": "#9D7F56",
+                        "accent-gold": "#B8966A",
+                        "background-light": "#F5EFE6",
+                        "background-dark": "#141210",
+                        "surface-light": "#FDFBF8",
+                        "surface-dark": "#1F1A17",
+                        "surface-elevated": "#EAE0D2",
+                        "text-main-light": "#2B2622",
+                        "text-main-dark": "#F4EFE8",
+                        "accent": "#B8966A",
+                        "accent-light": "#EDE4D6",
+                        terracotta: "#7D6B5C",
+                        success: "#1D9E75",
+                        error: "#A94442",
+                        "text-muted": "#6E6258",
+                        "brand-cream": "#FDFBF8",
+                        "brand-gold": "#B8966A",
+                        "brand-dark": "#2B2622",
+                        "brand-muted": "#D9D0C4",
+                        charcoal: "#2B2622",
+                        "charcoal-light": "#6E6258",
+                        "text-dark": "#2B2622",
+                        "accent-brass": "#C4A574",
+                    },
+      fontFamily: {
+        display: ["'Cormorant Garamond'", "serif"],
+        body: ["'Cormorant Garamond'", "Georgia", "serif"],
+      },
+      maxWidth: { "8xl": "90rem" },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "1rem",
+      },
+    },
+  },
+};
+</script>
+<script type="application/ld+json" id="darneo-global-business">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": "https://www.darneo.ma/#business",
+  "name": "DARNÉO",
+  "alternateName": "Darneo Rénovation Agadir",
+  "url": "https://www.darneo.ma",
+  "logo": "https://www.darneo.ma/logo.png",
+  "image": "https://www.darneo.ma/assets/hero-visual-new.png",
+  "description": "Entreprise de rénovation clé en main à Agadir depuis 2015. Appartements, villas, cuisines, salles de bain. Zellige, tadelakt, finitions haut de gamme.",
+  "foundingDate": "2015",
+  "telephone": "+212642599470",
+  "email": "contact@darneo.ma",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "I603 Avenue El Aaz, Tilila",
+    "addressLocality": "Agadir",
+    "addressRegion": "Souss-Massa",
+    "postalCode": "80000",
+    "addressCountry": "MA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.4278, "longitude": -9.5981 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  }],
+  "areaServed": [
+    { "@type": "City", "name": "Agadir" },
+    { "@type": "City", "name": "Inzegane" },
+    { "@type": "City", "name": "Ait Melloul" },
+    { "@type": "City", "name": "Dcheira" },
+    { "@type": "City", "name": "Taroudant" },
+    { "@type": "City", "name": "Tiznit" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services de rénovation",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rénovation intérieure appartement" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rénovation villa clé en main" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rénovation cuisine sur mesure" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rénovation salle de bain" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pose zellige et tadelakt" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coordination chantier clé en main" } }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "63",
+    "bestRating": "5"
+  },
+  "sameAs": ["https://share.google/UPbd75kRyFejwV4AM"]
+}
+</script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-body transition-colors duration-300">
+<nav class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-primary/10 dark:border-surface-light/10" aria-label="Navigation principale">
+<div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center gap-2">
+<a href="#accueil" class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary flex items-center justify-center rounded-sm text-white" aria-hidden="true">
+<span class="material-symbols-outlined text-2xl">architecture</span>
+</div>
+<span class="font-display font-bold text-2xl tracking-wide text-primary dark:text-secondary">DARNEO</span>
+</a>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#accueil">Accueil</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Nos Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#projets">Réalisations</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#expertise">Expertise</a>
+</div>
+<div class="hidden md:flex items-center space-x-6">
+<a class="flex items-center text-sm font-semibold opacity-80 hover:opacity-100 transition-opacity" href="tel:+212642599470">
+<span class="material-symbols-outlined text-lg mr-2" aria-hidden="true">call</span>
++212 642 599 470
+</a>
+<a class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-sm text-sm font-medium transition-all shadow-lg hover:shadow-primary/30 flex items-center" href="#devis">Demander un devis</a>
+</div>
+<div class="md:hidden flex items-center">
+<button type="button" id="nav-toggle" class="text-primary dark:text-white p-2 rounded-sm" aria-expanded="false" aria-controls="mobile-menu">
+<span class="material-symbols-outlined text-3xl" aria-hidden="true">menu</span>
+</button>
+</div>
+</div>
+<div id="mobile-menu" class="hidden md:hidden border-t border-primary/10 dark:border-surface-light/10 pb-4" role="dialog" aria-label="Menu">
+<div class="flex flex-col gap-1 pt-4">
+<a class="text-base font-medium py-2 px-2 rounded-sm hover:bg-primary/5 dark:hover:bg-white/5" href="#accueil">Accueil</a>
+<a class="text-base font-medium py-2 px-2 rounded-sm hover:bg-primary/5 dark:hover:bg-white/5" href="#services">Nos Services</a>
+<a class="text-base font-medium py-2 px-2 rounded-sm hover:bg-primary/5 dark:hover:bg-white/5" href="#projets">Réalisations</a>
+<a class="text-base font-medium py-2 px-2 rounded-sm hover:bg-primary/5 dark:hover:bg-white/5" href="#expertise">Expertise</a>
+<a class="text-base font-semibold py-3 px-2 mt-2 text-primary dark:text-secondary" href="tel:+212642599470">+212 642 599 470</a>
+<a class="text-center bg-primary text-white py-3 rounded-sm font-medium" href="#devis">Demander un devis</a>
+</div>
+</div>
+</div>
+</nav>
+<main id="accueil" class="relative w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 min-h-[calc(100vh-80px)]">
+<div class="lg:col-span-5 bg-primary relative flex flex-col justify-center p-8 lg:p-16 xl:p-20 overflow-hidden">
+<div class="absolute inset-0 pattern-overlay pointer-events-none"></div>
+<div class="relative z-10 max-w-lg">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white text-xs font-semibold uppercase tracking-wider mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                        Experts en Rénovation
+                    </div>
+<h1 class="font-display text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-tight mb-6">
+                        Rénovation sur mesure au <span class="text-secondary italic">Maroc.</span>
+</h1>
+<p class="text-white/90 text-lg mb-8 font-light leading-relaxed">
+                        De la conception à la réalisation, nous transformons villas, riads et espaces commerciaux avec une touche d'élégance marocaine et une qualité européenne irréprochable.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 mb-12">
+<a class="bg-secondary hover:bg-secondary-hover text-text-main-light text-center px-8 py-4 rounded-sm font-medium transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 flex justify-center items-center gap-2 group" href="#devis">
+                            Demander un devis
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">edit_document</span>
+</a>
+<a class="border border-white/30 hover:border-white hover:bg-white/5 text-white text-center px-8 py-4 rounded-sm font-medium transition-all flex justify-center items-center gap-2" href="#projets">
+                            Nos projets
+                            <span class="material-symbols-outlined text-sm">photo_library</span>
+</a>
+</div>
+<div class="border-t border-white/10 pt-8 mt-4">
+<p class="text-white/60 text-sm mb-4">Pourquoi nous choisir ?</p>
+<ul class="space-y-3">
+<li class="flex items-center text-white/90 text-sm">
+<span class="material-symbols-outlined text-secondary mr-3 text-xl">verified_user</span>
+                                Garantie décennale et respect des délais
+                            </li>
+<li class="flex items-center text-white/90 text-sm">
+<span class="material-symbols-outlined text-secondary mr-3 text-xl">palette</span>
+                                Matériaux nobles (Zellige, Tadelakt, Marbre)
+                            </li>
+<li class="flex items-center text-white/90 text-sm">
+<span class="material-symbols-outlined text-secondary mr-3 text-xl">engineering</span>
+                                Suivi de chantier digitalisé 24/7
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 relative min-h-[500px] lg:h-auto group">
+<img alt="Intérieur luxueux rénové style marocain moderne avec arches et piscine" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4OjgruxYbkAkI2eTadFAi6FFl-zYnXkpuzFNn5UC_d-ZsbyxMgyPA4RrhQ7JNA48UE30Vfc3rEeyK9VLYNxcDjSLyIlBi05ukalqs9NZaqxpmfW-pl-bjqND4Y_qNuaVsmQqf8WzX_pJrXaTdjYbi6SRf0gq4jq8tbZdAJQXOCz49Qip_xtafeZ7joq2uSRsVC1ES_txaRB9cAfEiEhIzBgYeHRw3de1zfT61UOn1f_3uPugcZAkzwQyHBqDQZYq9WtjFxQ43HKs"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 lg:from-transparent to-transparent lg:hidden"></div>
+<div class="absolute bottom-8 right-8 hidden md:block bg-surface-light dark:bg-surface-dark p-4 rounded shadow-2xl max-w-xs border-l-4 border-secondary backdrop-blur-md bg-opacity-95 dark:bg-opacity-95">
+<div class="flex items-center gap-3 mb-2">
+<div class="flex -space-x-2 overflow-hidden">
+<img alt="Client" class="inline-block h-8 w-8 rounded-full ring-2 ring-white dark:ring-gray-800 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6k5xsTgYN5PML1ntKHnPPGRVmmNmryNlgt_Mg7FSbWvpb5zil4rQdBUalTc2WZ5nnK3YDskpVC9jxjXhzN3hrGO180WjPu8GrCp_SWPf5ctq5qjIcyH8XIc36AusFIzY1Z5fYZVRGXSNrvltb695YLYqGBZYGw8JQcx-NXHe0Ag8q6tdvPl_ME5VX3i4RRgQ4oCf0ZDXI7sR-quvHEuVXCTh_8Om_sroB0YIUkPeRaSE6TZ7qOYsboRR0YU1tiz2mE9lOWlCiS3U"/>
+<img alt="Client" class="inline-block h-8 w-8 rounded-full ring-2 ring-white dark:ring-gray-800 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs-pdwOluRQcvxSFDERi9LulA9FxgOzQK2dS9u2Ex_1YGHTHTsdfVTfYzf8Lhbr3HtrUDqyueibUhMvgDZxZFkg8-hlx-EpNOF8y-YtS3O79NF2iu7-AdE0lZpSvRoqNgHFWk66qZAjtTf9BFKXvZ1C3FcSU5418xZgSg0iOvSrNxG9PsnMDXmroZEF4gQ5JzDomCTJ7ZVXhF09beKCSyYiirSvU-da2k0vu-SmbKUJ_D3kgyhZ4-6fizArwmz58607VKKIEPXyjs"/>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Projet Villa Anfa</span>
+</div>
+<p class="text-sm font-semibold text-primary dark:text-white">"Une rénovation spectaculaire qui respecte l'âme de notre maison."</p>
+</div>
+</div>
+</div>
+</main>
+
+<section id="expertise" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-background-light dark:bg-background-dark section-pad-tight">
+<div class="max-w-8xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-display text-3xl font-bold text-primary dark:text-white mb-4">Notre Expertise</h2>
+<div class="h-1 w-20 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-transparent hover:border-secondary/20">
+<div class="w-14 h-14 bg-primary/5 dark:bg-white/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary dark:text-secondary">
+<span class="material-symbols-outlined text-3xl">villa</span>
+</div>
+<h3 class="font-display text-xl font-bold mb-3 dark:text-white">Rénovation de Villa</h3>
+<p class="text-text-main-light/80 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                        Modernisation complète d'espaces résidentiels intégrant domotique et finitions traditionnelles.
+                    </p>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                        Découvrir <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-transparent hover:border-secondary/20">
+<div class="w-14 h-14 bg-primary/5 dark:bg-white/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary dark:text-secondary">
+<span class="material-symbols-outlined text-3xl">storefront</span>
+</div>
+<h3 class="font-display text-xl font-bold mb-3 dark:text-white">Espaces Commerciaux</h3>
+<p class="text-text-main-light/80 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                        Agencement de boutiques, restaurants et bureaux pour une expérience client inoubliable.
+                    </p>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                        Découvrir <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-transparent hover:border-secondary/20">
+<div class="w-14 h-14 bg-primary/5 dark:bg-white/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary dark:text-secondary">
+<span class="material-symbols-outlined text-3xl">format_paint</span>
+</div>
+<h3 class="font-display text-xl font-bold mb-3 dark:text-white">Artisanat Marocain</h3>
+<p class="text-text-main-light/80 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                        Pose experte de Zellige, Tadelakt, et bois sculpté par nos maâlems partenaires.
+                    </p>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                        Découvrir <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" class="bg-background-light dark:bg-background-dark section-pad border-t border-primary/5">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-16 border-b border-secondary/40 pb-6">
+<h1 class="font-display text-4xl md:text-6xl text-primary dark:text-secondary font-bold tracking-tight">
+                Nos services <span class="text-secondary dark:text-white text-3xl align-top material-icons-outlined">north_east</span>
+</h1>
+<p class="mt-6 text-xl text-charcoal-light dark:text-gray-400 max-w-3xl font-light leading-relaxed">
+                L'alliance du raffinement marocain et de l'exigence européenne. Une approche architecturale pour rénover vos espaces avec âme et précision.
+            </p>
+</div>
+<section class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-24">
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Construction de boutique" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCauEmubcUxvoowRn-N9LlN7gCTChmSkxAkg5Kcv-yycbNy-KsbOGR-C9jJT8mJ4iQ9TydBTYm73cjp5oiUaiO7L9u4amLQFpKNCHnQBY3zhxmKN2JfdyHwd-Qev7Pw8qq6CVNRMpjX92ap0ZSPkL3iEHf-QPmdKkYX9gimA9vneNkRVwQ9D7aQucb3tOiYihAaBqBpwXjkpceZehuS-0-UblU8cjXmqwZu2tGj4tCqYp4jbTF5l4BhX_IPRU3dBoGclnkKouFkkiw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Construction complète de boutiques, bureaux et restaurants
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Nous construisons vos espaces professionnels de A à Z, en respectant vos délais et vos exigences de qualité supérieure.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Rénovation appartement" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQpPSByv4jsREpSAJsVUlzVY3bIin_VUciZmN_jW9C1b31BeO0D-5nYrbJ1l4rMZj6h6zWNkd5drp540OL2RUd-68XTHRUl8wDjzlZkg4hXzzCpn6WG8Tj-js952w62h9Mhtot_21FRBBlul-Wq0rBjJiQDDiCsr5q5zZDd6qRhnO6SRBJzp54-xUtLfDs84E_z7D27ZhyW45BP4QFTytgVNvD9KpnHFs6XB3FqDmZJK27pJDTYY0cd5oyU2ct4SdOoSK4-mssNfw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Rénovation complète d'appartements et maisons
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Nous nous occupons de tout : de la gestion des travaux lourds jusqu'à l'installation finale et les finitions délicates.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Rénovation commercial" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARUjOvmYR5uIXYwmuDHSH6HPQlr2Vmx8lR0qw-0mw66sLN2a5lW8j8UzXtN7AO8lUkodPL-4Nj78WWpXo-vQZHW2BwYN9DNP0vBsd4-dmmHj2w2DzpRLR8gNDqu-75pEBaVDqn32CaO7gFlne2oWQIblwFWnwvbIIA-a8FAQG9Kev1ebc6zdXP0_A0hTYYB1XSi_HKZiv6eHQKc99CXdISlS_PvKEMcGFfI5GSZ5ojyrU-cKOairqE0VAp6s3LDmbGdKshjz51lMY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Travaux de rénovation entre deux locations commerciales
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Votre partenaire fiable pour des délais tenus, une qualité parfaite et une communication claire pour l'immobilier commercial.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Adaptation standards" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHyQwhXUwaozgYTlohzNBPKzLOT8JxaDFvAFVH0600modpFma48GgzITI2lMjKAex-yMeTDuA-jFJ0S_eYUrhZXqBZ0E3aUQ2AKyiW_an63Rt9DnD2GRKuY0jjSame2wwqAIiJ3Bw6iGJ6tSNzS9-HT1oQIy23ZN82kS-YmBraO7IJ1bEcf6qcaU-A54M-J3AzDASztnbf2bNUdZ1Hy4kdg2xbLPYuURe2bhIze2hY79z0a3Y-y_l5R3c8Hb76F3m8znNESbtwP_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Adaptation aux standards de marque et installation de décors
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Notre priorité : vous offrir un intérieur esthétique, durable et parfaitement optimisé pour votre quotidien.
+                    </p>
+</div>
+</div>
+</section>
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-8 md:p-16 shadow-sm border border-white/20">
+<div class="text-center mb-16">
+<h2 class="font-display text-3xl md:text-4xl text-primary dark:text-secondary mb-6 tracking-tight font-bold">
+                    Nous réalisons les travaux suivants
+                </h2>
+<div class="w-16 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-14">
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">plumbing</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Plomberie &amp; Bain</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Installation et rénovation complètes des systèmes de plomberie et création de salles de bain spa.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">electric_bolt</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Électricité</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Mise aux normes, installation et modernisation de vos systèmes électriques et domotique.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">format_paint</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Peinture</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Application de peintures intérieures et extérieures pour un rendu esthétique, durable et soigné.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">brush</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Enduit décoratif</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Finitions murales modernes et personnalisées avec des enduits décoratifs type Tadelakt ou béton.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">grid_view</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Carrelage &amp; Zellige</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Pose de carrelage pour sols et murs, adaptée à toutes les pièces, y compris les zones humides.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">carpenter</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Parquet &amp; Bois</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Installation de parquets classiques ou modernes, avec des finitions de haute qualité.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">home_repair_service</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Isolation</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Isolation thermique et acoustique pour améliorer votre confort et réduire vos dépenses.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">kitchen</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Cuisines</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Conception et montage de cuisines sur mesure, ergonomiques et élégantes.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">stairs</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Escaliers</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Fabrication et pose d'escaliers sur mesure, alliant sécurité, robustesse et design.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">ac_unit</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Climatisation</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Mise en place de systèmes de climatisation performants pour assurer confort et efficacité.
+                    </p>
+</article>
+</div>
+<div class="mt-20 text-center">
+<a class="inline-flex items-center justify-center px-10 py-4 border border-primary text-base font-medium rounded-full text-white bg-primary hover:bg-secondary hover:border-secondary transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="#">
+                    Demander un devis gratuit
+</a>
+</div>
+</section>
+
+</div>
+</section>
+<div class="w-full h-1.5 bg-gradient-to-r from-primary via-secondary to-primary" role="presentation"></div>
+
+<section id="projets" class="bg-background-light dark:bg-background-dark section-pad border-t border-primary/5">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h2 class="font-display text-4xl md:text-5xl text-text-dark dark:text-white font-medium mb-2">
+                    Nos projets<span class="text-primary">.</span>
+</h2>
+<p class="text-gray-600 dark:text-gray-400 max-w-xl text-lg font-light">
+                    Découvrez nos rénovations, de la pierre brute aux finitions d'exception. Une transformation architecturale inspirée par l'élégance marocaine.
+                </p>
+</div>
+<div class="hidden md:block h-px bg-accent w-1/3 mb-3 opacity-50"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Rue Courtalon After Renovation - Modern Living Room" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALbzE_eJ0lL_LTwjz8lFgB7ARV1ohM_P0cQlcBDNp5nEQFF-OdRauHj4jjw1CSV0IFQzk_JpGf3RRjGpwEtT_lTxsWKe3f8QpQZ-8-CTYnx6eEafTT4Dht7sDkuB86WopxrolwVmVazJssfu0tYhwWWTeMipi4zNsXCRzXRIUqb8rP9at88T54GnQM13mzHqLtoK_lLtpkAQCC7gAV28_47oRFt9N5WOpO8eJ5zOTFU_eiKePgn3LUtiLgcy7OIqUYc0kGFQuNm1s"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Rue Courtalon Before Renovation - Construction Site" class="absolute inset-0 w-full h-full object-cover filter sepia-[0.3] brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqh_EDjBv_c719dgsTjDpioKbHqCgTz1TLjbMesYqR5T85fFylu7aagBKjDnkLKHMCsmZPxwnFQZVahGZFEMEfAULvbNJG4R2dRdOqSHNzIEoedKILzMyYS6bFYhP1g3O3KYtSdgftroBs1GMEsou0cY75yf_9DVsSKatdEKKP4j6dfr_Hp1_F20wAeoAtNeB-s3zeXv_EWi41TJgU5mw_h5mSemHv8VPp0uwZA-_fDY3ZLbPv4vlwcnAoyh5GE_2aNkbmeNL_8PI"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl transform rotate-90 md:rotate-0">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+<span class="absolute top-4 left-4 bg-black/40 backdrop-blur-sm text-white text-xs px-2 py-1 rounded tracking-wider uppercase font-medium pointer-events-none">Avant</span>
+<span class="absolute top-4 right-4 bg-primary/80 backdrop-blur-sm text-white text-xs px-2 py-1 rounded tracking-wider uppercase font-medium pointer-events-none">Après</span>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">Rue Courtalon</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">75001 Paris</p>
+</div>
+</article>
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Rue Puebla After - Modern Kitchen" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADQyeS7I_J3ZUgQq1DOoGw_65AWauQ3GCKydJnvQOtA-Eamvw6FVll_H7lwPBi5R1m-2NzlDqpvd7K1m8_Fnfw7ZUQs5YUfqxqHGRqJ1UetKYGmSJgOD7IMXj1HQRFsZJYAP6BXxodCTSp7sT-5prZPuZ1uaDrcXEXDwd-vzpdLWHrVT_eejsQwUvdS9fQ-VkuyhNTVtoMZMqG0PWz6HXH3m5O8MM6nmYgCOsbiCKvC4MaSWFjwLKYOj8JdheeWZzdD7PqNxuI-6g"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Rue Puebla Before - Kitchen Construction" class="absolute inset-0 w-full h-full object-cover filter grayscale-[0.2]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5SCmjg5C-gzkNdsWtXrpIki8a9FEcjMu2H41MwqVa_6hvq2WMjBW7H0U5G6CJteTCOanNt4FUt-5xCy0B8epMWRGci0z8MvEhsAJDMJN30-epyKsKEdX6Wx0GpKmuTBaIimUOkeHl-O3FjejdkO8yOt7fdvUWK9USrb_xxx5vOWwNusa8W-whfEO5n4H8GgfUhmxuB3EtAvsoa7tR22aWLqWEoYwoIDpH1CF9uQg9rdEpIc8vi3qqM-vFqe5tXA-edS264IT2mtw"/>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">Rue Puebla</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">78600 Maisons Laffitte</p>
+</div>
+</article>
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Rue des Mathurins After - Restaurant Interior" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABvYaNH1zCSkpMaUL7jvaXtIHoBZGT1X3HLFTqhGv6wgc3KmUHJvKDO39Rw4V3H8BL8zMx6yIgOfG1g6a5OWSB0fHP4ZnrYYGPRnUHcV7ZNPz3VX7K0rzToUWDzuzTNNIg_4DNZ1nTQ9qT1J9bE5-I-mSkSmdpgoqrJjqoSmkcC03-RkO7U3FbvCJhxwy2G20rjt-mO2LgLuFi3aUOSS1VbbE0GpnEb-nk6G20JV_2A2fSWPz3tXJafrIR_t673jIiWgZHrCN3jw0"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Rue des Mathurins Before - Raw Space" class="absolute inset-0 w-full h-full object-cover filter contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmsRBqLzWs4Vr5jhBvFFnjzRrXEXJZQ1V-BHnO9bt-a-vvgJE-hRMkHDJbNdAMBFVDEood84sbIqT9hG_poc7H1cbO3mZE24D0UVq2HDmRzE5xkPz2GdyRumpxTpVluF1mJFWP3EJvWPyzJNkTHv4C6R7XiCq-HDwn66FYIVOWRM3NLmW-gfITft3yzXjhevPPxeR6rAmGLQXSACc2vcwG6lftINxMn_lAAUAZEdpVZf3-ekJlPdaSS9DE9hz3WwgDW-cYR9BWamQ"/>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">Rue des Mathurins</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">75008 Paris</p>
+</div>
+</article>
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Avenue Marceau After - Cozy Bedroom" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8uHJxXFHXdoBHWwAKNvNW81zxpJrIXnnxQcLMurH6cEhwKPxHPvJ-HckyfFPNpjIPM3ZdLD4ij3WQ4tiyuIgaFVIlsTjxjn7g5fDi80KbdhGDQVYv82j6mv0Xq-kciuIBH05laPujoQbp5FVABjrX6eFLr1SrASyu9U_MaKc-9OIAzM0aiYQncb-HurL3ZRRTquz_a4QUcT0KQf1u_E6x-2binIS7triaXaGenUb981My05VPoOf2eVLzZwnxLCPjr7gYSAcNXbo"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Avenue Marceau Before - Room Renovation" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmMLanPZlqpImPy86odR_NeiTuWC0E_VS2X-d1DVLVaVhgF8i3818d4tqQLZHa3HkrxWEhVHB5iwimbM7r9vSJ9yUJHS8XXq1Jq5k4222LFRsimtwzL-jbKWuIDGdaalWoSV_On9eOM9mst2T-fjTxjgqgPhxaTve--C0xuxJC_YEfcerj4PCn2MLJmsXm7gBQPjkdxBQ8qzOuJ0YFsBD2fedw3mDoG4wmIO9-Q2KyrM5sXKVsVH2xMk07t4vhRs04RYVu_BGeTXc"/>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">Avenue Marceau</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">75008 Paris</p>
+</div>
+</article>
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Rue de Douai After - Office Space" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcnH2BtTVa7-bRlWBHf8piJFRKz-GHcIC_FZhkdY_bDwrxRlSJa-aTnqMaDqPPoVH1rebBHVHNifMxXAKw_q6yz3Zjx7W8g9vPfjSvgdc3seB4-G0FP1nUEym9My7iSc8-mNZsKywmNEAoHsl8ar08toiIUYERVk4ZBtFlpgxK31YQLMZsJ1uhbZZfNtffY_5qQwarq1zxl-k1sjNGfVCp7K4DcSwVlI1FSRm-D6gM2bDUkWw5BYWu8u7om9Y6L_4KdJygCFNHkb0"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Rue de Douai Before - Office Construction" class="absolute inset-0 w-full h-full object-cover filter brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpq65eeHaEuSuOONxRjw5VfCh0SrfuI7anWHnyO2xWUDAGo7FjCkSBtQNg_HFCP_vowNj9vx8hJwFY5jr1vosdDyJKKcx9QkAzChnkUt5yDIRav5dkAO86htm7cf9AFNqS1BSrIRaPS4iy-AJ52MZHzV-OJfIFVj7EOIBJDeSgetCP0_DddvN6gHagvFbYxqPmSgQfjL4T1kiyK25Xsf55NMLFMujciU4KlsvuWCl91tGCaBUCvaIPBIOgQa1eou9um2Zr2muvIpA"/>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">43 Rue de Douai</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">75009 Paris</p>
+</div>
+</article>
+<article class="group">
+<div class="relative w-full aspect-[4/5] overflow-hidden rounded-lg shadow-sm border border-accent/20 dark:border-white/10 image-comparison-container">
+<img alt="Rue de l'Ange After - Luxury Boutique" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHB6txqVpeMsfTHEXC0VAPXioMhZdBp1OL5zJSrAt6lu5b87ESIFAtsKCUlzLSi9LJOZE9mCOQRT4CaRqC9F5wiAffeCVv8mrjeGZqCGJNlGVqNlzwWP7IbjuPcQLf3o3Vzo_L2yRJhW6ufV34Jmz7qoBEv7ZR7stLTImHCJ2hW7i0tKpz9XTYvUesAPvoIt0JjBcN88sJvQi5Vmoon1HPHxyI46yDDdAJ_toxIqZPVhnpVyVAt8qMg6dzsdrGeU_fFq0L-1IbGDA"/>
+<div class="absolute inset-0 w-full h-full slider-foreground" style="clip-path: inset(0 50% 0 0);">
+<img alt="Rue de l'Ange Before - Store Construction" class="absolute inset-0 w-full h-full object-cover filter grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWT06SLjeE5ETTckm9c9PHTm8KbjYmY0IxPJNahTfVOx1B0DH0NK8rbekbUFDv7TFzsDtwhtelUpnc4kfcjkdZZWus3wLt3yNXtVRgqjAlZ1kcVXKdsfnei1vpq9Jx-lLyOKjmx3--aeFglgDQEQ4QdoCPw0vBAv0YLrnY5EXYzTmRM1ZjzCzT33y0o_NYYhKtPE3gbNoEbb5R9s17MRHDnBEOjX5bOY0WVTcEGl_E4Yv7Evj_HAkrnqPl_xVVx987Aacwll256wA"/>
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.3)] slider-line pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center text-primary slider-button pointer-events-none z-20">
+<span class="material-icons-outlined text-xl">code</span>
+</div>
+<input aria-label="Contrôle avant/après rénovation" class="comparison-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" max="100" min="0" oninput="updateSlider(this)" type="range" value="50"/>
+</div>
+<div class="mt-4 flex justify-between items-baseline border-b border-gray-200 dark:border-gray-700 pb-2 transition-colors group-hover:border-primary/50">
+<h3 class="font-display text-xl text-text-dark dark:text-gray-100 font-medium">Rue de l'Ange</h3>
+<p class="font-body text-sm text-gray-500 dark:text-gray-400 font-light tracking-wide">5000 Namur, Belgique</p>
+</div>
+</article>
+</div>
+<div class="mt-20 text-center">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-medium rounded-md hover:bg-[#A95932] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 group" href="#">
+                Devis gratuit
+</a>
+<p class="mt-4 text-sm text-gray-500 dark:text-gray-400">
+                Vous avez un projet ? Parlons-en.
+            </p>
+</div>
+
+</div>
+</section>
+<section id="devis" class="py-14 md:py-20 px-4 bg-primary text-white text-center"><div class="max-w-3xl mx-auto"><h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Un projet de rénovation ?</h2><p class="text-white/85 text-lg mb-8 font-light leading-relaxed">Décrivez-nous votre bien à Agadir ou dans la région : nous revenons vers vous avec une première orientation claire.</p><a class="inline-flex items-center justify-center px-10 py-4 bg-secondary text-text-main-light font-semibold rounded-sm hover:bg-secondary-hover transition-all shadow-lg" href="https://www.darneo.ma/devis.html">Demander un devis en ligne</a></div></section>
+<section class="bg-[#CCFBF1] dark:bg-[#1E293B] py-16 md:py-20 px-6 sm:px-10 lg:px-20 border-b border-primary/10" aria-labelledby="newsletter-heading">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-10">
+<div class="max-w-xl text-center lg:text-left">
+<h2 id="newsletter-heading" class="font-display text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-[#F0FDFA] mb-3 tracking-tight">Restez inspiré</h2>
+<p class="text-[#595048] dark:text-[#a89f99] text-base leading-relaxed">Abonnez-vous à notre newsletter pour découvrir nos derniers projets et nos inspirations architecturales.</p>
+</div>
+<div class="w-full max-w-md">
+<form class="relative flex items-center" action="#" method="post">
+<label class="sr-only" for="newsletter-email">Votre adresse email</label>
+<input id="newsletter-email" name="email" class="w-full bg-white dark:bg-[#3e3430] border-none text-[#2E2E2C] dark:text-white placeholder-[#827168] py-4 pl-6 pr-32 rounded-lg shadow-sm focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="Votre adresse email" type="email" autocomplete="email"/>
+<button class="absolute right-2 top-2 bottom-2 bg-primary hover:bg-[#a9572b] text-white font-bold py-2 px-6 rounded-md transition-colors duration-300" type="button">S'inscrire</button>
+</form>
+</div>
+</div>
+</section>
+<footer class="bg-primary text-white pt-16 md:pt-20 pb-10 px-6 sm:px-10 lg:px-20 relative overflow-hidden">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkUkGiQ432zuEYfk-KBJwjenhV5vZY2O34T8AA1u_UXYyZokYX1bko_P7exsjlpYHAjs5OTXl4HFcm1kZ2EKSsqeUKNPcD3fmSlkc24Wyde9IbFHpFjsJV-pdKC2hCgWkEpdcGJXrXIQQdPf_JNYepPzI6ZOwYrAPNtlekSri3D0RB8NKM4Z7kQvKKQJOaBAyBV6OSnrTco79TyPoxiqtw98uuSDTt9Z-Mz6NNgI03hP0raQpudZc6MZMSQVFClAkpNQytvY3reKw');" aria-hidden="true"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10 mb-16">
+<div class="flex flex-col gap-6">
+<a class="inline-block" href="#accueil"><h2 class="font-display text-3xl font-extrabold tracking-tight text-white uppercase">DARNEO</h2></a>
+<p class="text-white/80 text-sm leading-relaxed max-w-xs font-light">Rénovation et architecture d'intérieur à Agadir.<br/>L'art de vivre marocain, l'exigence européenne.</p>
+</div>
+<div class="flex flex-col gap-6">
+<h3 class="text-xs font-bold tracking-widest text-[#F0FDFA]/60 uppercase">Explorer</h3>
+<nav class="flex flex-col gap-3" aria-label="Pied de page">
+<a class="text-[#F0FDFA] hover:text-accent-brass transition-colors duration-300 text-sm font-medium" href="#accueil">Accueil</a>
+<a class="text-[#F0FDFA] hover:text-accent-brass transition-colors duration-300 text-sm font-medium" href="#services">Services</a>
+<a class="text-[#F0FDFA] hover:text-accent-brass transition-colors duration-300 text-sm font-medium" href="#projets">Réalisations</a>
+<a class="text-[#F0FDFA] hover:text-accent-brass transition-colors duration-300 text-sm font-medium" href="#expertise">Expertise</a>
+</nav>
+</div>
+<div class="flex flex-col gap-6">
+<h3 class="text-xs font-bold tracking-widest text-[#F0FDFA]/60 uppercase">Nous contacter</h3>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3 text-[#F0FDFA]">
+<span class="material-symbols-outlined text-accent-brass text-[20px] mt-0.5" aria-hidden="true">location_on</span>
+<div class="flex flex-col text-sm font-light leading-relaxed">
+<span>I603 Avenue El Aaz, Tilila</span>
+<span>80000 Agadir, Maroc</span>
+</div>
+</div>
+<a class="flex items-center gap-3 text-[#F0FDFA] group" href="tel:+212642599470">
+<span class="material-symbols-outlined text-accent-brass text-[20px] group-hover:text-white transition-colors" aria-hidden="true">call</span>
+<span class="text-sm font-light group-hover:text-accent-brass transition-colors">+212 642 599 470</span>
+</a>
+<a class="flex items-center gap-3 text-[#F0FDFA] group" href="mailto:contact@darneo.ma">
+<span class="material-symbols-outlined text-accent-brass text-[20px] group-hover:text-white transition-colors" aria-hidden="true">mail</span>
+<span class="text-sm font-light group-hover:text-accent-brass transition-colors">contact@darneo.ma</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h3 class="text-xs font-bold tracking-widest text-[#F0FDFA]/60 uppercase">Suivez-nous</h3>
+<div class="flex gap-4">
+<a aria-label="Instagram" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-accent-brass hover:border-accent-brass hover:text-primary transition-all duration-300" href="https://www.instagram.com" rel="noopener noreferrer"><span class="font-bold text-sm">Ig</span></a>
+<a aria-label="LinkedIn" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-accent-brass hover:border-accent-brass hover:text-primary transition-all duration-300" href="https://www.linkedin.com" rel="noopener noreferrer"><span class="font-bold text-sm">Li</span></a>
+</div>
+<p class="text-[#F0FDFA]/60 text-xs mt-4 font-light">Inspirations et coulisses de chantier.</p>
+</div>
+</div>
+<div class="h-px w-full bg-white/10 mb-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-[#F0FDFA]/70">
+<p>© 2026 DARNEO. Tous droits réservés.</p>
+<div class="flex flex-wrap items-center justify-center gap-6">
+<a class="hover:text-accent-brass transition-colors" href="https://www.darneo.ma/mentions-legales.html">Mentions légales</a>
+<a class="hover:text-accent-brass transition-colors" href="https://www.darneo.ma/politique-confidentialite.html">Politique de confidentialité</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="js/app.js"></script>
+<script src="/js/mobile-cta-reveal.js" defer></script>
+</body>
+</html>

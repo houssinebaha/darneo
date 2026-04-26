@@ -1,0 +1,30 @@
+/**
+ * Accueil maquette Stitch : annule les styles globaux (mobile-base, etc.)
+ * qui changent polices et tailles de cibles tactiles par rapport à Stitch.
+ */
+html.darneo-stitch-homepage nav,
+html.darneo-stitch-homepage nav a,
+html.darneo-stitch-homepage nav button {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+}
+
+html.darneo-stitch-homepage h1.font-display,
+html.darneo-stitch-homepage h2.font-display,
+html.darneo-stitch-homepage h3.font-display,
+html.darneo-stitch-homepage h4.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+}
+
+/* La nav Stitch n’utilise pas les mêmes min. 48px que le reste du site */
+html.darneo-stitch-homepage nav a,
+html.darneo-stitch-homepage nav button {
+  min-height: unset !important;
+  min-width: unset !important;
+}
+
+/* Conserver des cibles confortables dans le pied de page */
+html.darneo-stitch-homepage footer a[href^="tel:"],
+html.darneo-stitch-homepage footer a[href^="mailto:"] {
+  min-height: 48px;
+  min-width: 48px;
+}

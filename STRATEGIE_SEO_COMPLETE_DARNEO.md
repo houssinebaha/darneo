@@ -1526,8 +1526,51 @@ Cette stratégie SEO complète positionne DARNÉO pour dominer les recherches Go
 
 ---
 
+---
+
+# 🎨 RÈGLE GLOBALE : STANDARDS D'IMAGES SEO
+
+**⚠️ RÈGLE PERMANENTE - À APPLIQUER AUTOMATIQUEMENT À TOUS LES ARTICLES**
+
+Chaque article de blog doit inclure **UNE image principale générée automatiquement** respectant les critères suivants :
+
+## Standards d'Image (Obligatoires)
+- **Type :** Réaliste, professionnelle, photographique (JAMAIS illustration ou abstrait)
+- **Interdictions :** Aucun humain, texte, logo, signe, ou watermark
+- **Pertinence :** Contextuellement liée au sujet (rénovation, architecture, matériaux, contexte marocain)
+- **Format :** 16:9, résolution minimum 1920×1080
+- **Qualité :** Composition propre, éclairage professionnel, couleurs naturelles
+
+## Métadonnées SEO (Génération Automatique)
+1. **Nom de fichier :** kebab-case, sans accents (ex: `renovation-villa-maroc-guide.jpg`)
+2. **ALT text :** Langage naturel, mot-clé utilisé UNE SEULE FOIS
+3. **Légende :** Professionnelle et neutre
+
+**Pour plus de détails, voir : `REGLE_GLOBALE_IMAGES_SEO.md`**
+
+---
+
+# 📝 GUIDE DE STYLE D'ÉCRITURE
+
+**⚠️ STANDARD PERMANENT - À APPLIQUER SUR TOUT LE SITE**
+
+Pour assurer une cohérence parfaite du style d'écriture sur l'ensemble du site tout en respectant les exigences SEO, consultez le **Guide de Style d'Écriture DARNÉO**.
+
+**Points clés :**
+- Ton : Professionnel mais accessible, bienveillant, authentique
+- Expressions signature : "L'alliance du raffinement marocain et de l'exigence européenne", "Rénovation clé en main", "Avec passion et précision"
+- Vocabulaire : Matériaux nobles, maâlems, savoir-faire, excellence
+- Structure : Phrases 15-25 mots, paragraphes 3-5 phrases, sections H2/H3 claires
+- SEO : Intégration naturelle (1-2% densité), mot-clé dans H1 et premier paragraphe
+
+**Pour plus de détails, voir : `GUIDE_STYLE_ECRITURE_DARNEO.md`**
+
+---
+
 **Document créé par:** Stratège SEO Senior  
 **Date:** Janvier 2025  
-**Version:** 1.0  
+**Version:** 1.2 (Mise à jour : Guide de style d'écriture ajouté)  
 **Prochaine révision:** Trimestrielle
+
+
 

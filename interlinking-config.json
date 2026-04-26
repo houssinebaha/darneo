@@ -1,0 +1,260 @@
+{
+  "clusters": {
+    "renovation-interieure": {
+      "name": "Rénovation Intérieure",
+      "pillar_article": "renovation-maison-maroc-guide-complet",
+      "articles": [
+        "renovation-maison-maroc-guide-complet",
+        "renovation-appartement-maroc-guide-prix",
+        "renovation-salle-de-bain-maroc-guide-2025",
+        "renovation-cuisine-maroc-guide-prix-2025",
+        "amenagement-interieur-maroc-guide-2025",
+        "renovation-cle-en-main-maroc-avantages"
+      ],
+      "keywords": [
+        "rénovation intérieure",
+        "rénovation maison",
+        "rénovation appartement",
+        "rénovation salle de bain",
+        "rénovation cuisine",
+        "aménagement intérieur"
+      ]
+    },
+    "decoration-interieure": {
+      "name": "Décoration Intérieure",
+      "pillar_article": "decoration-interieure-maroc-tendances-2025",
+      "articles": [
+        "decoration-interieure-maroc-tendances-2025",
+        "design-interieur-maroc-tendances-2025",
+        "faux-plafond-moderne-maroc-guide-2025",
+        "peinture-interieure-maroc-guide-2025"
+      ],
+      "keywords": [
+        "décoration intérieure",
+        "design intérieur",
+        "tendances design",
+        "faux plafond",
+        "peinture intérieure"
+      ]
+    },
+    "materiaux-finitions": {
+      "name": "Matériaux & Finitions",
+      "pillar_article": "carrelage-moderne-maroc-guide-prix-2025",
+      "articles": [
+        "carrelage-moderne-maroc-guide-prix-2025",
+        "faux-plafond-moderne-maroc-guide-2025",
+        "peinture-interieure-maroc-guide-2025"
+      ],
+      "keywords": [
+        "carrelage moderne",
+        "Zellige",
+        "faux plafond",
+        "peinture",
+        "matériaux rénovation"
+      ]
+    },
+    "budget-prix": {
+      "name": "Budget, Devis & Coûts",
+      "pillar_article": "budget-renovation-maroc-2025-prix-reels-calculs",
+      "articles": [
+        "budget-renovation-maroc-2025-prix-reels-calculs",
+        "cout-renovation-appartement-maroc-2025",
+        "devis-renovation-maroc-comment-obtenir",
+        "devis-renovation-agadir-guide-2025"
+      ],
+      "keywords": [
+        "budget rénovation",
+        "coût rénovation",
+        "prix rénovation",
+        "devis rénovation",
+        "prix au m²"
+      ]
+    },
+    "conseils-pratiques": {
+      "name": "Conseils Pratiques",
+      "pillar_article": "renovation-villa-maroc-guide-budget",
+      "articles": [
+        "renovation-villa-maroc-guide-budget",
+        "renovation-riad-maroc-authenticite-modernite",
+        "erreurs-renovation-maroc-eviter",
+        "entreprise-renovation-maroc-comment-choisir"
+      ],
+      "keywords": [
+        "rénovation villa",
+        "rénovation riad",
+        "conseils rénovation",
+        "erreurs à éviter"
+      ]
+    },
+    "entreprise-expertise": {
+      "name": "Entreprise & Expertise",
+      "pillar_article": "entreprise-renovation-agadir-pourquoi-darneo",
+      "articles": [
+        "entreprise-renovation-maroc-comment-choisir",
+        "entreprise-renovation-agadir-pourquoi-darneo",
+        "renovation-cle-en-main-maroc-avantages"
+      ],
+      "keywords": [
+        "entreprise rénovation",
+        "rénovation clé en main",
+        "entreprise Agadir"
+      ]
+    }
+  },
+  "cross_cluster_links": {
+    "renovation-interieure": ["decoration-interieure", "materiaux-finitions", "budget-prix"],
+    "decoration-interieure": ["renovation-interieure", "materiaux-finitions"],
+    "materiaux-finitions": ["renovation-interieure", "decoration-interieure"],
+    "budget-prix": ["renovation-interieure", "conseils-pratiques"],
+    "conseils-pratiques": ["budget-prix", "renovation-interieure"],
+    "entreprise-expertise": ["renovation-interieure", "budget-prix"]
+  },
+  "anchor_text_variations": {
+    "budget-renovation-maroc-2025-prix-reels-calculs": [
+      "budget rénovation Maroc 2025",
+      "prix rénovation au Maroc",
+      "coût rénovation maison Maroc",
+      "calcul budget rénovation",
+      "prix rénovation m² Maroc"
+    ],
+    "carrelage-moderne-maroc-guide-prix-2025": [
+      "Zellige vs carrelage moderne",
+      "choix carrelage rénovation",
+      "guide carrelage Maroc",
+      "prix carrelage moderne",
+      "comparaison Zellige carrelage"
+    ],
+    "decoration-interieure-maroc-tendances-2025": [
+      "tendances design intérieur 2025",
+      "décoration intérieure Maroc",
+      "tendances décoration Maroc",
+      "design intérieur 2025",
+      "tendances design Maroc"
+    ],
+    "renovation-maison-maroc-guide-complet": [
+      "rénovation maison Maroc",
+      "guide rénovation maison",
+      "rénovation complète maison",
+      "comment rénover une maison",
+      "rénovation maison étape par étape"
+    ],
+    "renovation-appartement-maroc-guide-prix": [
+      "rénovation appartement Maroc",
+      "prix rénovation appartement",
+      "rénovation appartement Agadir",
+      "coût rénovation appartement"
+    ],
+    "renovation-salle-de-bain-maroc-guide-2025": [
+      "rénovation salle de bain Maroc",
+      "rénovation SDB",
+      "prix rénovation salle de bain",
+      "salle de bain spa Maroc"
+    ],
+    "renovation-cuisine-maroc-guide-prix-2025": [
+      "rénovation cuisine Maroc",
+      "prix rénovation cuisine",
+      "cuisine moderne Maroc",
+      "rénovation cuisine Agadir"
+    ],
+    "renovation-villa-maroc-guide-budget": [
+      "rénovation villa Maroc",
+      "budget rénovation villa",
+      "guide rénovation villa",
+      "rénovation villa étape par étape"
+    ],
+    "renovation-riad-maroc-authenticite-modernite": [
+      "rénovation riad Maroc",
+      "riad authentique",
+      "rénovation riad traditionnel",
+      "riad moderne"
+    ],
+    "faux-plafond-moderne-maroc-guide-2025": [
+      "faux plafond moderne",
+      "faux plafond LED",
+      "plafond suspendu Maroc",
+      "faux plafond placo"
+    ],
+    "peinture-interieure-maroc-guide-2025": [
+      "peinture intérieure Maroc",
+      "peinture maison",
+      "prix peinture intérieure",
+      "peinture moderne"
+    ],
+    "amenagement-interieur-maroc-guide-2025": [
+      "aménagement intérieur Maroc",
+      "aménagement maison",
+      "design intérieur",
+      "aménagement espace"
+    ],
+    "design-interieur-maroc-tendances-2025": [
+      "design intérieur Maroc",
+      "tendances design",
+      "architecture intérieure",
+      "style intérieur Maroc"
+    ],
+    "devis-renovation-maroc-comment-obtenir": [
+      "devis rénovation Maroc",
+      "comment obtenir un devis",
+      "devis gratuit rénovation",
+      "demander devis rénovation"
+    ],
+    "devis-renovation-agadir-guide-2025": [
+      "devis rénovation Agadir",
+      "devis travaux Agadir",
+      "entreprise rénovation Agadir",
+      "devis gratuit Agadir"
+    ],
+    "cout-renovation-appartement-maroc-2025": [
+      "coût rénovation appartement",
+      "prix rénovation appartement Maroc",
+      "budget rénovation appartement",
+      "coût travaux appartement"
+    ],
+    "erreurs-renovation-maroc-eviter": [
+      "erreurs rénovation à éviter",
+      "pièges rénovation",
+      "conseils rénovation",
+      "erreurs courantes rénovation"
+    ],
+    "entreprise-renovation-maroc-comment-choisir": [
+      "choisir entreprise rénovation",
+      "entreprise rénovation Maroc",
+      "comment choisir rénovateur",
+      "sélection entreprise travaux"
+    ],
+    "entreprise-renovation-agadir-pourquoi-darneo": [
+      "entreprise rénovation Agadir",
+      "DARNÉO rénovation",
+      "rénovation Agadir",
+      "expert rénovation Agadir"
+    ],
+    "renovation-cle-en-main-maroc-avantages": [
+      "rénovation clé en main",
+      "rénovation complète",
+      "avantages rénovation clé en main",
+      "rénovation tout compris"
+    ]
+  },
+  "service_pages": {
+    "services": "services.html",
+    "contact": "contact.html",
+    "realisations": "realisations.html"
+  },
+  "linking_rules": {
+    "min_links_per_article": 3,
+    "max_links_per_article": 6,
+    "min_same_cluster": 2,
+    "max_same_cluster": 4,
+    "min_cross_cluster": 1,
+    "max_cross_cluster": 2,
+    "pillar_link_required": true,
+    "service_link_required": false
+  }
+}
+
+
+
+
+
+
+

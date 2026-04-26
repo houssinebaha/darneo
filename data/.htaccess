@@ -1,0 +1,4 @@
+# Bloquer l'accès direct au fichier JSON des vues
+<Files "article-views.json">
+    Require all denied
+</Files>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>Real Estate (Off‑Market) | DARNÉO</title>
+    <meta
+      name="description"
+      content="Accédez à une sélection immobilière off‑market. Aucun bien n’est affiché publiquement : accès réservé aux clients qualifiés."
+    />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+
+    <!-- Tailwind (comme les autres pages) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind = window.tailwind || {};
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1F1A17",
+              "background-light": "#F5EFE6",
+              "background-dark": "#141210",
+              "text-main-light": "#2B2622",
+              "text-main-dark": "#F4EFE8",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS site -->
+    <link rel="stylesheet" href="/css/mobile-base.css" />
+    <link rel="stylesheet" href="/css/darneo-design-system.css" />
+    <link rel="stylesheet" href="/css/darneo-luxury.css" />
+    <link rel="stylesheet" href="/css/darneo-premium-landing.css" />
+    <link rel="stylesheet" href="/css/darneo-main-nav-unified.css" />
+  </head>
+
+  <body
+    class="darneo-home darneo-home-premium bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-body transition-colors duration-300 scroll-smooth"
+  >
+    <!-- Navigation (injectée) -->
+    <div id="site-nav"></div>
+    <script>
+      (function () {
+        function normalizePath(p) {
+          if (!p) return "/";
+          p = p.split("?")[0].split("#")[0];
+          if (p === "/index.html") p = "/";
+          if (p.length > 1 && p.endsWith("/")) p = p.slice(0, -1);
+          return p;
+        }
+
+        function normalizeHref(href) {
+          if (!href) return "/";
+          try {
+            if (href.startsWith("http")) return normalizePath(new URL(href).pathname);
+          } catch (e) {}
+          return normalizePath(href);
+        }
+
+        fetch("/components/_nav.html")
+          .then((r) => r.text())
+          .then((html) => {
+            var mount = document.getElementById("site-nav");
+            if (!mount) return;
+            mount.innerHTML = html;
+
+            var current = normalizePath(window.location.pathname || "/");
+            var links = mount.querySelectorAll("nav a[href]");
+            links.forEach(function (a) {
+              var target = normalizeHref(a.getAttribute("href"));
+              if (target === current) a.classList.add("active");
+            });
+          });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        // En local, cette page sert de passerelle vers la vraie page Next (React).
+        // On redirige automatiquement, avec option d’annuler.
+        var target = "http://localhost:3000/off-market";
+
+        // Uniquement en local (évite comportement surprenant si publié tel quel).
+        var host = (window.location && window.location.hostname) || "";
+        var isLocal =
+          host === "127.0.0.1" || host === "localhost" || host.endsWith(".local") || host === "0.0.0.0";
+        if (!isLocal) return;
+
+        // Laisse le temps d’afficher la nav + un message.
+        window.setTimeout(function () {
+          try {
+            window.location.assign(target);
+          } catch (e) {
+            window.location.href = target;
+          }
+        }, 250);
+
+        // Expose un moyen simple d’annuler si besoin
+        var t = window.setTimeout(function () {
+          try {
+            window.location.assign(target);
+          } catch (e) {
+            window.location.href = target;
+          }
+        }, 250);
+
+        window.__darneoCancelOffMarketRedirect = function () {
+          if (t) window.clearTimeout(t);
+        };
+      })();
+    </script>
+
+    <main class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <section class="rounded-3xl border border-primary/10 bg-white/70 dark:bg-white/5 backdrop-blur p-8 sm:p-12">
+        <p class="text-xs tracking-[0.32em] uppercase opacity-70">
+          Real Estate • Off‑Market • Accès privé
+        </p>
+        <h1 class="mt-5 font-title text-3xl sm:text-4xl font-semibold tracking-tight">
+          Accédez à l’immobilier off‑market
+        </h1>
+        <p class="mt-4 max-w-2xl opacity-80 leading-relaxed">
+          Aucun bien n’est affiché publiquement. L’accès est réservé aux profils qualifiés (acheteurs et vendeurs),
+          avec un process discret et encadré.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="/contact.html" class="darneo-nav-cta-desktop inline-flex">
+            <span>Nous contacter</span>
+          </a>
+          <a
+            href="http://localhost:3000/off-market"
+            class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-black/15 bg-white/50 hover:bg-white/70 transition text-sm font-semibold"
+            rel="noopener"
+          >
+            Ouvrir la version Next (dev)
+          </a>
+        </div>
+
+        <div class="mt-8 text-sm opacity-70">
+          Redirection automatique vers la version Next:
+          <span class="font-semibold">localhost:3000/off-market</span>.
+          Si rien ne s’ouvre, clique sur le bouton ci-dessus.
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+

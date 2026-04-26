@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Test Articles</title>
+    <!-- SEO: LocalBusiness global (#business) — une seule entité par page -->
+    <script type="application/ld+json" id="darneo-global-business">
+{
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.darneo.ma/#business",
+      "name": "DARNÉO",
+      "alternateName": "Darneo Rénovation Agadir",
+      "url": "https://www.darneo.ma",
+      "logo": "https://www.darneo.ma/logo.png",
+      "image": "https://www.darneo.ma/assets/hero-visual-new.png",
+      "description": "Entreprise de rénovation clé en main à Agadir depuis 2015. Appartements, villas, cuisines, salles de bain. Zellige, tadelakt, finitions haut de gamme.",
+      "foundingDate": "2015",
+      "telephone": "+212642599470",
+      "email": "contact@darneo.ma",
+      "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "I603 Avenue El Aaz, Tilila",
+            "addressLocality": "Agadir",
+            "addressRegion": "Souss-Massa",
+            "postalCode": "80000",
+            "addressCountry": "MA"
+      },
+      "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 30.4278,
+            "longitude": -9.5981
+      },
+      "openingHoursSpecification": [
+            {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                  ],
+                  "opens": "09:00",
+                  "closes": "18:00"
+            }
+      ],
+      "areaServed": [
+            {
+                  "@type": "City",
+                  "name": "Agadir"
+            },
+            {
+                  "@type": "City",
+                  "name": "Inzegane"
+            },
+            {
+                  "@type": "City",
+                  "name": "Ait Melloul"
+            },
+            {
+                  "@type": "City",
+                  "name": "Dcheira"
+            },
+            {
+                  "@type": "City",
+                  "name": "Taroudant"
+            },
+            {
+                  "@type": "City",
+                  "name": "Tiznit"
+            }
+      ],
+      "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services de rénovation",
+            "itemListElement": [
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation intérieure appartement"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation villa clé en main"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation cuisine sur mesure"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation salle de bain"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Pose zellige et tadelakt"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Coordination chantier clé en main"
+                        }
+                  }
+            ]
+      },
+      "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "63",
+            "bestRating": "5"
+      },
+      "sameAs": [
+            "https://share.google/UPbd75kRyFejwV4AM"
+      ]
+}
+    </script>
+    <link rel="stylesheet" href="css/darneo-design-system.css"/>
+</head>
+<body>
+    <h1>Test Articles Data</h1>
+    <div id="result"></div>
+    <script src="articles-data.js"></script>
+    <script>
+        setTimeout(function() {
+            const result = document.getElementById('result');
+            if (typeof articles !== 'undefined') {
+                result.innerHTML = '<p style="color: green;">✅ articles est défini!</p>';
+                result.innerHTML += '<p>Nombre d'articles: ' + Object.keys(articles).length + '</p>';
+                result.innerHTML += '<p>Premier article: ' + Object.keys(articles)[0] + '</p>';
+            } else {
+                result.innerHTML = '<p style="color: red;">❌ articles n'est PAS défini</p>';
+            }
+        }, 1000);
+    </script>
+
+#darneoMobileBottomBar { padding-bottom: calc(0px + env(safe-area-inset-bottom)); }
+  .darneo-mobile-bottom-cta a { -webkit-tap-highlight-color: transparent; }
+}
+
+
+<!-- DARNÉO Mobile Bottom CTA (mobile-only) -->
+<div id="darneoMobileBottomBar" class="darneo-mobile-bottom-cta md:hidden fixed left-0 right-0 bottom-0 z-50 bg-primary text-white border-t border-white/10 px-3 py-3">
+  <div class="flex items-center gap-2">
+    <a href="tel:+212642599470" class="flex-1 inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 transition-colors rounded-xl px-3 py-3 text-sm font-semibold min-h-[48px]">
+      <span class="material-symbols-outlined text-base">phone</span>
+      <span>Appeler</span>
+    </a>
+    <a href="devis.html" class="flex-1 inline-flex items-center justify-center gap-2 bg-[#C69B2F] hover:bg-[#A8831F] transition-colors rounded-xl px-3 py-3 text-sm font-semibold min-h-[48px]">
+      <span class="material-symbols-outlined text-base">chat</span>
+      <span>Devis</span>
+    </a>
+  </div>
+  <div class="text-center text-[11px] text-white/70 pt-1" style="padding-bottom: env(safe-area-inset-bottom);">
+    Devis gratuit sous 48h
+  </div>
+</div>
+
+
+<style>
+@media (max-width: 767px) {
+  #mobileMenu {
+    background: #F5F2ED;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.10);
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    overflow: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+  #mobileMenu a { font-size: 14px; line-height: 20px; }
+}
+</style>
+
+
+<style id="darneoMobileUxCss">
+  /* DARNÉO mobile-only UX upgrades */
+  @media (max-width: 767px) {
+    body { padding-bottom: 120px; }
+
+    /* Guarantee the CTA is actually visible on mobile */
+    #darneoMobileBottomBar {
+      display: block !important;
+      bottom: env(safe-area-inset-bottom, 0px) !important;
+      background: #F5F2ED !important;
+      color: #1C2B3A !important;
+      border-top: 1px solid #D9CFC3 !important;
+      padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+      z-index: 70 !important;
+      box-shadow: 0 -14px 30px rgba(0,0,0,0.07);
+    }
+
+    /* Small disclaimer line */
+    #darneoMobileBottomBar > div:last-child {
+      color: rgba(47,47,47,0.72) !important;
+    }
+
+    /* Call button (neutral) */
+    #darneoMobileBottomBar .flex > a:nth-child(1) {
+      background: #F0EBE3 !important;
+      color: #1C2B3A !important;
+      border: 1px solid #D9CFC3 !important;
+      box-shadow: none !important;
+    }
+
+    /* Quote button (CTA) */
+    #darneoMobileBottomBar .flex > a:nth-child(2) {
+      background: #C69B2F !important;
+      color: #FFFFFF !important;
+      border: 0 !important;
+    }
+    #darneoMobileBottomBar .flex > a:nth-child(2):hover {
+      background: #A8831F !important;
+    }
+
+    .darneo-mobile-bottom-cta a { -webkit-tap-highlight-color: transparent; }
+
+    /* Mobile nav polish (dropdown readability) */
+    #mobileMenu {
+      background: #F5F2ED;
+      box-shadow: 0 14px 40px rgba(0,0,0,0.10);
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      overflow: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    #mobileMenu a {
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    /* Prevent mobile input zoom + improve tap targets */
+    #devis-form input,
+    #devis-form textarea,
+    #devis-form select {
+      font-size: 16px !important;
+      min-height: 48px !important;
+    }
+  }
+
+  @media (min-width: 768px) {
+    #darneoMobileBottomBar { display: none !important; }
+  }
+</style>
+
+<script src="/js/mobile-cta-reveal.js" defer></script>
+</body>
+</html>

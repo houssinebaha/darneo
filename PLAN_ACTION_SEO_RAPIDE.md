@@ -266,3 +266,9 @@
 **Révision:** Mensuelle  
 **Suivi:** Google Analytics + Search Console hebdomadaire
 
+
+
+
+
+
+

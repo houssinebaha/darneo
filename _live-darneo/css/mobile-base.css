@@ -1,0 +1,451 @@
+/* Base mobile optimizations - Darneo.ma */
+/* Stack: Tailwind CSS (CDN) + css/darneo-design-system.css (--font-ui / --font-display) */
+/* Typographie : Cormorant Garamond (site entier) */
+
+/* === Fix global anti-overflow (priorité), évite le scroll horizontal sur mobile === */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+    line-height: 1.6;
+    font-family: var(--font-ui, "Cormorant Garamond", Georgia, serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
+}
+nav, nav a, button, label, caption, .font-sans {
+    font-family: var(--font-ui, "Cormorant Garamond", Georgia, serif);
+}
+img, video, iframe, embed, object {
+    max-width: 100%;
+    height: auto;
+}
+/* Touch targets min 48x48px (Google) */
+button, input[type="submit"], input[type="button"],
+a[href^="tel:"], a[href^="mailto:"], a[href^="https://wa.me"] { min-height: 48px; min-width: 48px; }
+input[type="text"], input[type="email"], input[type="tel"], textarea, select {
+    font-size: 16px !important; min-height: 48px; padding: 0.75rem 1rem;
+}
+
+/* Mobile (max 767px) - Centrage et anti-overflow */
+@media (max-width: 767px) {
+    /* Corps : taille fluide entre ~15px et 16px, lisible sur petits écrans */
+    body {
+        font-size: clamp(0.9375rem, 0.35rem + 2.2vw, 1rem);
+        line-height: 1.65;
+    }
+    
+    /*
+     * Aucun mot coupé en deux (ni tiret de césure) : mots entiers, renvoi à la ligne entre mots.
+     * Longs mots/URLs : break-word seulement si le mot dépasse vraiment la largeur, sans hyphens: auto.
+     */
+    body, p, li, td, th, label {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+        word-break: normal;
+        hyphens: none;
+        -webkit-hyphens: none;
+        -ms-hyphens: none;
+    }
+    p a, li a, .article-content a, .prose a {
+        overflow-wrap: break-word;
+        word-break: normal;
+        hyphens: none;
+        -webkit-hyphens: none;
+        -ms-hyphens: none;
+    }
+    h1, h2, h3, h4 {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+        word-break: normal;
+        hyphens: none;
+        -webkit-hyphens: none;
+        -ms-hyphens: none;
+    }
+    /* Fil d’Ariane & petits libellés nav : mots entiers */
+    body > nav a,
+    body > nav span:not(.material-symbols-outlined),
+    #article-content > nav a,
+    #article-content > nav span#breadcrumb-category {
+        word-break: normal !important;
+        overflow-wrap: normal !important;
+        hyphens: none !important;
+        -webkit-hyphens: none !important;
+        -ms-hyphens: none !important;
+    }
+
+    /* Articles blog : bord à bord sur mobile (supprime les marges latérales) */
+    #article-content > nav .max-w-4xl,
+    #article-content > header,
+    #article-content > header .max-w-4xl,
+    #article-content > main,
+    #article-content > main > .max-w-4xl {
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    #article-content > main .article-content {
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    
+    /* Flex rangée nav : min-width 0 sur les zones qui doivent tronquer, pas sur tout le site ([class*="flex"] trop large). */
+    body > nav > div > div.flex > *:not(#mobileMenuBtn):not(div[class*="md:hidden"]),
+    body > nav > div > div[class*="flex"] > *:not(#mobileMenuBtn):not(div[class*="md:hidden"]) {
+        min-width: 0;
+    }
+    /* Grille d’accueil (#mainNav) : pas de classe utilitaire "flex" sur .nav-main-grid, règle dédiée */
+    body > nav > div > div.nav-main-grid > *:not(#mobileMenuBtn):not(.nav-mobile-actions):not(.nav-right-cluster) {
+        min-width: 0;
+    }
+    #mainNav #mobileMenuBtn,
+    body > nav .nav-mobile-menu-btn,
+    body > nav button[onclick*="toggleMobileMenu"],
+    body > nav button[onclick*="mobileMenu"] {
+        min-width: 48px !important;
+        min-height: 48px !important;
+        flex-shrink: 0 !important;
+        display: inline-flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        cursor: pointer !important;
+        -webkit-tap-highlight-color: rgba(198, 169, 107, 0.25);
+        pointer-events: auto !important;
+    }
+    /* Icône burger : terracotta lisible sur fond crème (bordure + fond dans le HTML) */
+    #mainNav #mobileMenuBtn,
+    body > nav button[onclick*="toggleMobileMenu"],
+    body > nav button[onclick*="mobileMenu"] {
+        color: var(--color-primary) !important;
+    }
+    #mainNav #mobileMenuBtn svg,
+    body > nav button[onclick*="toggleMobileMenu"] svg,
+    body > nav button[onclick*="mobileMenu"] svg,
+    #mainNav #mobileMenuBtn .material-symbols-outlined,
+    body > nav button[onclick*="toggleMobileMenu"] .material-symbols-outlined,
+    body > nav button[onclick*="mobileMenu"] .material-symbols-outlined {
+        color: currentColor !important;
+    }
+    #mainNav #mobileMenuBtn svg *,
+    body > nav button[onclick*="toggleMobileMenu"] svg *,
+    body > nav button[onclick*="mobileMenu"] svg * {
+        fill: currentColor !important;
+        stroke: currentColor !important;
+    }
+    /* Cluster droit (accueil) : ne jamais réduire à zéro sur mobile (sinon burger / langue invisibles) */
+    body > nav .nav-right-cluster {
+        flex-shrink: 0 !important;
+        min-width: min-content !important;
+    }
+    body > nav .nav-mobile-actions {
+        flex-shrink: 0 !important;
+        min-width: min-content !important;
+    }
+    /* Rangée nav : overflow-hidden recoupait le burger à droite, garder seulement le clip vertical si besoin */
+    body > nav > div > div.flex.overflow-hidden {
+        overflow-x: visible !important;
+        overflow-y: hidden;
+    }
+    body > nav > div > div.flex > div[class*="md:hidden"] {
+        flex-shrink: 0;
+        min-width: min-content;
+    }
+    /* Panneau menu ouvert (Tailwind hidden retiré), exclure .mobile-menu-inner (téléchargement.html = display géré en CSS) */
+    body > nav #mobileMenu:not(.hidden):not(.mobile-menu-inner) {
+        display: block !important;
+        visibility: visible !important;
+        position: relative;
+        z-index: 60;
+    }
+    
+    /* Conteneurs principaux */
+    main, section, .max-w-7xl, .max-w-8xl, [class*="max-w"] {
+        max-width: 100% !important;
+        width: 100%;
+    }
+    
+    
+    /* Grilles : largeur fluide (ne pas forcer display:block sur .grid, Tailwind) */
+    .grid {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Barre nav : visible = overflow visible (hidden masquait burger/lang à droite). Scroll H bloqué au niveau html/body. */
+    body > nav.sticky,
+    body > nav {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: visible;
+    }
+    #mainNav .nav-main-grid {
+        min-width: 0;
+        width: 100%;
+    }
+    /* Barre #appeler-devis : masquée par défaut, révélée près du bas (js/mobile-cta-reveal.js) */
+    #appeler-devis.mobile-sticky-cta-bar {
+        transform: translate3d(0, 110%, 0);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease, visibility 0.28s;
+        will-change: transform;
+    }
+    #appeler-devis.mobile-sticky-cta-bar.mobile-sticky-cta-bar--visible {
+        transform: translate3d(0, 0, 0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+    body:has(#appeler-devis.mobile-sticky-cta-bar--visible) {
+        padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    }
+    .mobile-sticky-cta-bar {
+        padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Logo + burger : rétrécir le logo pour éviter le débordement horizontal (sinon overflow-x du body masque le burger) */
+    body > nav a.logo {
+        flex-shrink: 1 !important;
+        min-width: 0 !important;
+    }
+    /* Accueil (#mainNav) : largeurs gérées dans index.html, autres pages */
+    body > nav:not(#mainNav) a.logo {
+        max-width: min(44vw, 148px) !important;
+    }
+
+    /* Panneau menu (pages génériques) : centrer ; #mainNav = liens alignés à gauche (lisible, cohérent) */
+    #mobileMenu, #mobileMenu a {
+        text-align: center !important;
+    }
+    #mainNav #mobileMenu,
+    #mainNav #mobileMenu a.mobile-nav-link,
+    #mainNav #mobileMenu a:not(.btn-accent-cta) {
+        text-align: left !important;
+    }
+    
+    /* Tableaux : scroll horizontal si nécessaire */
+    .overflow-x-auto {
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Tableaux : ne pas dépasser le viewport (wrappers .overflow-x-auto pour le scroll) */
+    main table {
+        max-width: 100%;
+    }
+    
+    /* Centrage contenu principal sur mobile */
+    main .text-center,
+    section .text-center,
+    .max-w-4xl.mx-auto,
+    .max-w-2xl.mx-auto {
+        text-align: center !important;
+    }
+    
+    /* Réduire le contenu sur mobile - éviter la surcharge */
+    .hero-card-desc {
+        display: none !important;
+    }
+    
+    /* Hero gauche : masquer paragraphes longs, garder titre + slogan */
+    .mobile-simplify-hero .hero-intro-p1,
+    .mobile-simplify-hero .hero-intro-p2 {
+        display: none !important;
+    }
+    
+    /* Limiter les introductions de section à 2 lignes */
+    .mobile-line-clamp-2 {
+        display: -webkit-box !important;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    
+    /* Sections : raccourcir les descriptions sur mobile */
+    section .max-w-2xl.mx-auto p,
+    section .max-w-3xl.mx-auto p {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    
+    /* Expertise cards : masquer description, garder titre + lien */
+    .expertise-card-desc {
+        display: none !important;
+    }
+}
+
+/* Tablette (768px → 1023px) : paddings latéraux cohérents avec safe-area */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .max-w-8xl.mx-auto,
+    .max-w-7xl.mx-auto {
+        padding-left: max(1.5rem, env(safe-area-inset-left));
+        padding-right: max(1.5rem, env(safe-area-inset-right));
+    }
+}
+
+/* Logo header : fond transparent ; pas de drop-shadow sur #mainNav (halo clair sur header sombre) */
+body > nav a.logo img[src*="logo.png"],
+img.nav-logo-darneo {
+    mix-blend-mode: normal;
+    filter: drop-shadow(0 1px 1px rgba(47, 47, 47, 0.08));
+}
+#mainNav a.logo img[src*="logo.png"],
+#mainNav img.nav-logo-darneo {
+    filter: none !important;
+    -webkit-filter: none !important;
+}
+/* Mode sombre : relief léger sauf barre principale #mainNav */
+html.dark body > nav:not(#mainNav) a.logo img[src*="logo.png"],
+html.dark body > nav:not(#mainNav) img.nav-logo-darneo {
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
+    opacity: 1;
+}
+html.dark #mainNav a.logo img[src*="logo.png"],
+html.dark #mainNav img.nav-logo-darneo {
+    filter: none !important;
+    -webkit-filter: none !important;
+    opacity: 1;
+}
+
+/* Tableaux (prix, comparatifs) dans .article-content, centrage même avec .prose / min-w-full / cache ancien */
+.article-content .overflow-x-auto {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+}
+.article-content .overflow-x-auto > table,
+.article-content.prose .overflow-x-auto > table,
+.article-content.prose-lg .overflow-x-auto > table {
+    display: table !important;
+    width: auto !important;
+    max-width: min(100%, 42rem) !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Articles blog : texte justifié (deux bords alignés), sans toucher aux blocs .not-prose (tableaux, CTA…) */
+.article-content.prose p,
+.article-content.prose-lg p,
+.article-content.prose li,
+.article-content.prose-lg li {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+}
+
+/* unset : respecte text-center / alignement défini sur le bloc parent (.not-prose) */
+.article-content.prose .not-prose p,
+.article-content.prose-lg .not-prose p,
+.article-content.prose .not-prose li,
+.article-content.prose-lg .not-prose li {
+    text-align: unset;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+}
+
+.article-content.prose blockquote,
+.article-content.prose blockquote p,
+.article-content.prose-lg blockquote,
+.article-content.prose-lg blockquote p {
+    text-align: start;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+}
+
+/*
+ * Listes « icône + texte » (flex) : ne pas justifier ni couper les mots sur le <li>.
+ * Sinon le navigateur crée une boîte flex par nœud (<strong> séparé du texte) → colonnes
+ * étroites et césure caractère par caractère sur mobile.
+ */
+.article-content.prose li.flex,
+.article-content.prose-lg li.flex {
+    text-align: start;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+}
+.article-content.prose li.flex > span[class*="material-symbols"],
+.article-content.prose-lg li.flex > span[class*="material-symbols"] {
+    flex-shrink: 0;
+}
+/* Bloc de texte après l’icône (souvent un <span> englobant tout le libellé) */
+.article-content.prose li.flex > span:not([class*="material-symbols"]),
+.article-content.prose-lg li.flex > span:not([class*="material-symbols"]) {
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+/*
+ * Titres mobile (≤767px), après Tailwind sur la plupart des pages ; sur index, lien mobile-base post-Tailwind.
+ * !important : passe les utilitaires text-4xl / md:text-5xl sur <h1>–<h4> et .font-display.
+ * #hero-visual-intro h1 : laissé à mobile-ux.css (sélecteur #id + !important).
+ */
+@media (max-width: 767px) {
+    h1,
+    h1.font-display {
+        font-size: clamp(1.45rem, 4vw + 0.75rem, 1.95rem) !important;
+        line-height: 1.18 !important;
+        letter-spacing: 0.012em;
+    }
+
+    h2,
+    h2.font-display {
+        font-size: clamp(1.28rem, 3.2vw + 0.5rem, 1.75rem) !important;
+        line-height: 1.22 !important;
+        letter-spacing: 0.015em;
+    }
+
+    h3,
+    h3.font-display {
+        font-size: clamp(1.06rem, 2.1vw + 0.42rem, 1.3rem) !important;
+        line-height: 1.28 !important;
+    }
+
+    h4,
+    h4.font-display {
+        font-size: clamp(1rem, 1.55vw + 0.38rem, 1.125rem) !important;
+        line-height: 1.32 !important;
+    }
+
+    /* Titres de cartes / FAQ souvent en text-xl ou text-2xl sans balise h2 */
+    .font-display.text-2xl {
+        font-size: clamp(1.1rem, 2vw + 0.48rem, 1.35rem) !important;
+        line-height: 1.28 !important;
+    }
+
+    .font-display.text-xl {
+        font-size: clamp(1.02rem, 1.5vw + 0.42rem, 1.2rem) !important;
+        line-height: 1.3 !important;
+    }
+}
+
+/* Pied de page marine : logo couleurs comme le header (annule invert / mix-blend / opacity des utilitaires) */
+footer.bg-primary img[src*="logo.png"],
+#main-footer img[src*="logo.png"] {
+    filter: none !important;
+    mix-blend-mode: normal !important;
+    opacity: 1 !important;
+}

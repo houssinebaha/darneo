@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html class="" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DARNEO - Nos Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                        primary: "#1F1A17",
+                        secondary: "#B8966A",
+                        "secondary-hover": "#9D7F56",
+                        "accent-gold": "#B8966A",
+                        "background-light": "#F5EFE6",
+                        "background-dark": "#141210",
+                        "surface-light": "#FDFBF8",
+                        "surface-dark": "#1F1A17",
+                        "surface-elevated": "#EAE0D2",
+                        "text-main-light": "#2B2622",
+                        "text-main-dark": "#F4EFE8",
+                        "accent": "#B8966A",
+                        "accent-light": "#EDE4D6",
+                        terracotta: "#7D6B5C",
+                        success: "#1D9E75",
+                        error: "#A94442",
+                        "text-muted": "#6E6258",
+                        "brand-cream": "#FDFBF8",
+                        "brand-gold": "#B8966A",
+                        "brand-dark": "#2B2622",
+                        "brand-muted": "#D9D0C4",
+                        charcoal: "#2B2622",
+                        "charcoal-light": "#6E6258",
+                        "text-dark": "#2B2622",
+                        "accent-brass": "#C4A574",
+                    },
+                fontFamily: {
+                    display: ["Manrope", "sans-serif"],
+                    body: ["Lato", "sans-serif"]
+                },
+                borderRadius: {
+                    DEFAULT: "0.25rem",
+                    lg: "0.5rem",
+                    xl: "1rem", // More organic curve for tadelakt feel
+                    "2xl": "1.5rem",
+                    full: "9999px"
+                }
+            }
+        }
+    };
+</script>
+<style>
+    html { scroll-behavior: smooth; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #F5F2ED; }
+    ::-webkit-scrollbar-thumb {
+            background: #C69B2F;
+            border-radius: 4px; }
+</style>
+    <!-- SEO: LocalBusiness global (#business) — une seule entité par page -->
+    <script type="application/ld+json" id="darneo-global-business">
+{
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.darneo.ma/#business",
+      "name": "DARNÉO",
+      "alternateName": "Darneo Rénovation Agadir",
+      "url": "https://www.darneo.ma",
+      "logo": "https://www.darneo.ma/logo.png",
+      "image": "https://www.darneo.ma/assets/hero-visual-new.png",
+      "description": "Entreprise de rénovation clé en main à Agadir depuis 2015. Appartements, villas, cuisines, salles de bain. Zellige, tadelakt, finitions haut de gamme.",
+      "foundingDate": "2015",
+      "telephone": "+212642599470",
+      "email": "contact@darneo.ma",
+      "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "I603 Avenue El Aaz, Tilila",
+            "addressLocality": "Agadir",
+            "addressRegion": "Souss-Massa",
+            "postalCode": "80000",
+            "addressCountry": "MA"
+      },
+      "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 30.4278,
+            "longitude": -9.5981
+      },
+      "openingHoursSpecification": [
+            {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                  ],
+                  "opens": "09:00",
+                  "closes": "18:00"
+            }
+      ],
+      "areaServed": [
+            {
+                  "@type": "City",
+                  "name": "Agadir"
+            },
+            {
+                  "@type": "City",
+                  "name": "Inzegane"
+            },
+            {
+                  "@type": "City",
+                  "name": "Ait Melloul"
+            },
+            {
+                  "@type": "City",
+                  "name": "Dcheira"
+            },
+            {
+                  "@type": "City",
+                  "name": "Taroudant"
+            },
+            {
+                  "@type": "City",
+                  "name": "Tiznit"
+            }
+      ],
+      "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services de rénovation",
+            "itemListElement": [
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation intérieure appartement"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation villa clé en main"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation cuisine sur mesure"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Rénovation salle de bain"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Pose zellige et tadelakt"
+                        }
+                  },
+                  {
+                        "@type": "Offer",
+                        "itemOffered": {
+                              "@type": "Service",
+                              "name": "Coordination chantier clé en main"
+                        }
+                  }
+            ]
+      },
+      "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "63",
+            "bestRating": "5"
+      },
+      "sameAs": [
+            "https://share.google/UPbd75kRyFejwV4AM"
+      ]
+}
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-gray-200 font-body antialiased transition-colors duration-300">
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="mb-16 border-b border-secondary/40 pb-6">
+<h1 class="font-display text-4xl md:text-6xl text-primary dark:text-secondary font-bold tracking-tight">
+                Nos services <span class="text-secondary dark:text-white text-3xl align-top material-icons-outlined">north_east</span>
+</h1>
+<p class="mt-6 text-xl text-charcoal-light dark:text-gray-400 max-w-3xl font-light leading-relaxed">
+                L'alliance du raffinement marocain et de l'exigence européenne. Une approche architecturale pour rénover vos espaces avec âme et précision.
+            </p>
+</div>
+<section class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-24">
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Construction de boutique" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCauEmubcUxvoowRn-N9LlN7gCTChmSkxAkg5Kcv-yycbNy-KsbOGR-C9jJT8mJ4iQ9TydBTYm73cjp5oiUaiO7L9u4amLQFpKNCHnQBY3zhxmKN2JfdyHwd-Qev7Pw8qq6CVNRMpjX92ap0ZSPkL3iEHf-QPmdKkYX9gimA9vneNkRVwQ9D7aQucb3tOiYihAaBqBpwXjkpceZehuS-0-UblU8cjXmqwZu2tGj4tCqYp4jbTF5l4BhX_IPRU3dBoGclnkKouFkkiw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Construction complète de boutiques, bureaux et restaurants
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Nous construisons vos espaces professionnels de A à Z, en respectant vos délais et vos exigences de qualité supérieure.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Rénovation appartement" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQpPSByv4jsREpSAJsVUlzVY3bIin_VUciZmN_jW9C1b31BeO0D-5nYrbJ1l4rMZj6h6zWNkd5drp540OL2RUd-68XTHRUl8wDjzlZkg4hXzzCpn6WG8Tj-js952w62h9Mhtot_21FRBBlul-Wq0rBjJiQDDiCsr5q5zZDd6qRhnO6SRBJzp54-xUtLfDs84E_z7D27ZhyW45BP4QFTytgVNvD9KpnHFs6XB3FqDmZJK27pJDTYY0cd5oyU2ct4SdOoSK4-mssNfw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Rénovation complète d'appartements et maisons
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Nous nous occupons de tout : de la gestion des travaux lourds jusqu'à l'installation finale et les finitions délicates.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Rénovation commercial" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARUjOvmYR5uIXYwmuDHSH6HPQlr2Vmx8lR0qw-0mw66sLN2a5lW8j8UzXtN7AO8lUkodPL-4Nj78WWpXo-vQZHW2BwYN9DNP0vBsd4-dmmHj2w2DzpRLR8gNDqu-75pEBaVDqn32CaO7gFlne2oWQIblwFWnwvbIIA-a8FAQG9Kev1ebc6zdXP0_A0hTYYB1XSi_HKZiv6eHQKc99CXdISlS_PvKEMcGFfI5GSZ5ojyrU-cKOairqE0VAp6s3LDmbGdKshjz51lMY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Travaux de rénovation entre deux locations commerciales
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Votre partenaire fiable pour des délais tenus, une qualité parfaite et une communication claire pour l'immobilier commercial.
+                    </p>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl shadow-md aspect-[16/10] mb-5">
+<img alt="Adaptation standards" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHyQwhXUwaozgYTlohzNBPKzLOT8JxaDFvAFVH0600modpFma48GgzITI2lMjKAex-yMeTDuA-jFJ0S_eYUrhZXqBZ0E3aUQ2AKyiW_an63Rt9DnD2GRKuY0jjSame2wwqAIiJ3Bw6iGJ6tSNzS9-HT1oQIy23ZN82kS-YmBraO7IJ1bEcf6qcaU-A54M-J3AzDASztnbf2bNUdZ1Hy4kdg2xbLPYuURe2bhIze2hY79z0a3Y-y_l5R3c8Hb76F3m8znNESbtwP_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 bg-primary/95 backdrop-blur-sm p-6 pr-10 max-w-[90%] rounded-tr-xl border-t border-r border-secondary/50 shadow-lg">
+<h3 class="text-white font-display text-xl font-semibold leading-tight tracking-wide">
+                            Adaptation aux standards de marque et installation de décors
+                        </h3>
+</div>
+</div>
+<div class="pl-4 border-l-2 border-secondary/60">
+<p class="text-charcoal dark:text-gray-300 text-base leading-relaxed">
+                        Notre priorité : vous offrir un intérieur esthétique, durable et parfaitement optimisé pour votre quotidien.
+                    </p>
+</div>
+</div>
+</section>
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-8 md:p-16 shadow-sm border border-white/20">
+<div class="text-center mb-16">
+<h2 class="font-display text-3xl md:text-4xl text-primary dark:text-secondary mb-6 tracking-tight font-bold">
+                    Nous réalisons les travaux suivants
+                </h2>
+<div class="w-16 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-14">
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">plumbing</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Plomberie &amp; Bain</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Installation et rénovation complètes des systèmes de plomberie et création de salles de bain spa.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">electric_bolt</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Électricité</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Mise aux normes, installation et modernisation de vos systèmes électriques et domotique.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">format_paint</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Peinture</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Application de peintures intérieures et extérieures pour un rendu esthétique, durable et soigné.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">brush</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Enduit décoratif</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Finitions murales modernes et personnalisées avec des enduits décoratifs type Tadelakt ou béton.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">grid_view</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Carrelage &amp; Zellige</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Pose de carrelage pour sols et murs, adaptée à toutes les pièces, y compris les zones humides.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">carpenter</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Parquet &amp; Bois</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Installation de parquets classiques ou modernes, avec des finitions de haute qualité.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">home_repair_service</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Isolation</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Isolation thermique et acoustique pour améliorer votre confort et réduire vos dépenses.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">kitchen</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Cuisines</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Conception et montage de cuisines sur mesure, ergonomiques et élégantes.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">stairs</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Escaliers</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Fabrication et pose d'escaliers sur mesure, alliant sécurité, robustesse et design.
+                    </p>
+</article>
+<article class="flex flex-col items-start group">
+<div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/50 mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+<span class="material-icons-outlined text-3xl">ac_unit</span>
+</div>
+<h4 class="font-display font-bold text-lg text-charcoal dark:text-white mb-2 tracking-wide">Climatisation</h4>
+<p class="text-sm text-charcoal-light dark:text-gray-400 font-normal leading-relaxed">
+                        Mise en place de systèmes de climatisation performants pour assurer confort et efficacité.
+                    </p>
+</article>
+</div>
+<div class="mt-20 text-center">
+<a class="inline-flex items-center justify-center px-10 py-4 border border-primary text-base font-medium rounded-full text-white bg-primary hover:bg-secondary hover:border-secondary transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1" href="#">
+                    Demander un devis gratuit
+</a>
+</div>
+</section>
+</main>
+<div class="w-full h-3 bg-gradient-to-r from-primary via-secondary to-primary"></div>
+
+<script src="/js/mobile-cta-reveal.js" defer></script>
+</body>
+</html>

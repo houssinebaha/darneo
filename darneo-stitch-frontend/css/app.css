@@ -1,0 +1,121 @@
+/**
+ * DARNEO Stitch landing — premium spacing & typography overrides
+ * Base layout from Stitch exports; complements Tailwind CDN.
+ */
+
+:root {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Cormorant Garamond", Georgia, serif;
+  --section-y: clamp(3.5rem, 8vw, 7rem);
+  --section-y-tight: clamp(2.5rem, 5vw, 4rem);
+  --prose-width: 42rem;
+  --tracking-display: -0.02em;
+  --leading-body: 1.65;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Display headings: tighter tracking, optical balance */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: var(--tracking-display);
+}
+
+main .font-display.text-4xl,
+main .font-display.text-5xl,
+main .font-display.text-6xl {
+  line-height: 1.08;
+}
+
+/* Body copy rhythm */
+.font-body,
+body.font-body {
+  line-height: var(--leading-body);
+}
+
+/* Section vertical rhythm */
+.section-pad {
+  padding-top: var(--section-y);
+  padding-bottom: var(--section-y);
+}
+
+.section-pad-tight {
+  padding-top: var(--section-y-tight);
+  padding-bottom: var(--section-y-tight);
+}
+
+/* Hero pattern — slightly softer */
+.pattern-overlay {
+  background-image: radial-gradient(
+    rgba(198, 155, 47, 0.35) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+  opacity: 0.12;
+}
+
+/* Scrollbar — aligned with brand */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f2ed;
+}
+::-webkit-scrollbar-thumb {
+  background: #c69b2f;
+  border-radius: 4px;
+}
+
+/* Before/after slider — thumb hit area (from Stitch projets) */
+input[type="range"].comparison-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+  background: transparent;
+  cursor: ew-resize;
+  pointer-events: auto;
+}
+input[type="range"].comparison-range::-moz-range-thumb {
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+  background: transparent;
+  border: 0;
+  cursor: ew-resize;
+  pointer-events: auto;
+}
+
+.image-comparison-container {
+  touch-action: none;
+}
+
+/* Focus visibility for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #c69b2f;
+  outline-offset: 2px;
+}

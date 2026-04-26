@@ -1,0 +1,29 @@
+# robots.txt — DARNÉO (SEO FIX: pas de blocage des pages marketing)
+User-agent: *
+Allow: /
+
+# Fichiers techniques / backup uniquement
+Disallow: /.htaccess
+Disallow: /.htpasswd
+Disallow: /*.md$
+Disallow: /*.py$
+Disallow: /*.log$
+Disallow: /*.env$
+Disallow: /*.ini$
+Disallow: /*.conf$
+Disallow: /*.bak$
+Disallow: /*.backup$
+Disallow: /*.old$
+Disallow: /*.tmp$
+Disallow: /*.temp$
+Disallow: /*.sql$
+Disallow: /*.db$
+Disallow: /.git/
+Disallow: /.svn/
+Disallow: /.hg/
+Disallow: /.bzr/
+
+# (retiré Disallow: /*.json$ — inutile et pouvait prêter à confusion)
+
+Sitemap: https://www.darneo.ma/sitemap.xml
+Sitemap: https://darneo.ma/sitemap.xml
